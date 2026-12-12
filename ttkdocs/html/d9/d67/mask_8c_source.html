@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -226,7 +226,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;    <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *masked;</div>
 <div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;</div>
 <div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;    masked = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)(width * width));</div>
-<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;    <span class="keywordflow">if</span>(masked == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;    <span class="keywordflow">if</span>(masked == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;</div>
 <div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    <a class="code" href="../../d9/d67/mask_8c.html#ad1c35d8f045be97b466f254dc27c7ca1">maskMakers</a>[mask](width, frame, masked);</div>
 <div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;</div>
@@ -240,11 +240,11 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;</div>
 <div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;    <span class="keywordflow">if</span>(mask &lt; 0 || mask &gt;= <a class="code" href="../../d9/d67/mask_8c.html#aceffe879f5f003612edad24b62427027">maskNum</a>) {</div>
 <div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;        errno = EINVAL;</div>
-<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;    }</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;</div>
 <div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;    masked = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)(width * width));</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    <span class="keywordflow">if</span>(masked == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    <span class="keywordflow">if</span>(masked == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;</div>
 <div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;    <a class="code" href="../../d9/d67/mask_8c.html#ad1c35d8f045be97b466f254dc27c7ca1">maskMakers</a>[mask](width, frame, masked);</div>
 <div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <a class="code" href="../../d9/d67/mask_8c.html#a8c414b4a20b00adb507ec4c1fdd2d05f">Mask_writeFormatInformation</a>(width, masked, mask, level);</div>
@@ -403,11 +403,11 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00328"></a><span class="lineno">  328</span>&#160;    <span class="keywordtype">int</span> w2 = width * width;</div>
 <div class="line"><a name="l00329"></a><span class="lineno">  329</span>&#160;</div>
 <div class="line"><a name="l00330"></a><span class="lineno">  330</span>&#160;    mask = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)w2);</div>
-<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    <span class="keywordflow">if</span>(mask == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00331"></a><span class="lineno">  331</span>&#160;    <span class="keywordflow">if</span>(mask == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00332"></a><span class="lineno">  332</span>&#160;    bestMask = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)w2);</div>
-<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keywordflow">if</span>(bestMask == NULL) {</div>
+<div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    <span class="keywordflow">if</span>(bestMask == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(mask);</div>
-<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    }</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    <span class="keywordflow">for</span>(i = 0; i &lt; <a class="code" href="../../d9/d67/mask_8c.html#aceffe879f5f003612edad24b62427027">maskNum</a>; i++) {</div>
@@ -437,6 +437,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="mask_8c_html_a860d5bd30062232a7885058b234bd384"><div class="ttname"><a href="../../d9/d67/mask_8c.html#a860d5bd30062232a7885058b234bd384">Mask_mask1</a></div><div class="ttdeci">static int Mask_mask1(int width, const unsigned char *s, unsigned char *d)</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d67/mask_8c_source.html#l00106">mask.c:106</a></div></div>
 <div class="ttc" id="qrspec_8h_html"><div class="ttname"><a href="../../d0/d23/qrspec_8h.html">qrspec.h</a></div></div>
 <div class="ttc" id="config_8h_html_a07e2e4f838c349e7ab5129b8e50896f6"><div class="ttname"><a href="../../db/d16/config_8h.html#a07e2e4f838c349e7ab5129b8e50896f6">STATIC_IN_RELEASE</a></div><div class="ttdeci">#define STATIC_IN_RELEASE</div><div class="ttdef"><b>Definition:</b> <a href="../../db/d16/config_8h_source.html#l00095">config.h:95</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="qrspec_8c_html_aa6f506a291c45903fa015dc7249eac7d"><div class="ttname"><a href="../../d7/d2e/qrspec_8c.html#aa6f506a291c45903fa015dc7249eac7d">QRspec_getFormatInfo</a></div><div class="ttdeci">unsigned int QRspec_getFormatInfo(int mask, QRecLevel level)</div><div class="ttdoc">Return BCH encoded format information pattern. </div><div class="ttdef"><b>Definition:</b> <a href="../../d7/d2e/qrspec_8c_source.html#l00381">qrspec.c:381</a></div></div>
 <div class="ttc" id="qrencode_8h_html_a35d70229ba985c61bbdab27b0f65740e"><div class="ttname"><a href="../../d3/dbf/qrencode_8h.html#a35d70229ba985c61bbdab27b0f65740e">QRecLevel</a></div><div class="ttdeci">QRecLevel</div><div class="ttdoc">Level of error correction. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/dbf/qrencode_8h_source.html#l00126">qrencode.h:126</a></div></div>
 <div class="ttc" id="mask_8c_html_a5955f90761d0d33105776087d98a0299"><div class="ttname"><a href="../../d9/d67/mask_8c.html#a5955f90761d0d33105776087d98a0299">Mask_mask6</a></div><div class="ttdeci">static int Mask_mask6(int width, const unsigned char *s, unsigned char *d)</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d67/mask_8c_source.html#l00131">mask.c:131</a></div></div>
@@ -465,7 +466,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

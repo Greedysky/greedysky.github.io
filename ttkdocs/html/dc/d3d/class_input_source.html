@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -75,9 +75,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <a href="#signals">Signals</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
-<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
-<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="../../dd/da9/class_input_source-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">InputSource Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -112,6 +110,8 @@ Signals</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad69411b863b42b3a5425f28fa3312a7a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#ad69411b863b42b3a5425f28fa3312a7a">InputSource</a> (<a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> QString &amp;<a class="el" href="../../dc/d3d/class_input_source.html#aa8cdbecd6073c537618a46b70ae135e8">path</a>, QObject *parent=nullptr)</td></tr>
 <tr class="separator:ad69411b863b42b3a5425f28fa3312a7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09958a0275a39a619a5b64b3e86e76ed"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a09958a0275a39a619a5b64b3e86e76ed">~InputSource</a> ()</td></tr>
+<tr class="separator:a09958a0275a39a619a5b64b3e86e76ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb56816952bb47b5dd5a71694151567e"><td class="memItemLeft" align="right" valign="top">virtual QIODevice *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#afb56816952bb47b5dd5a71694151567e">ioDevice</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> =0</td></tr>
 <tr class="separator:afb56816952bb47b5dd5a71694151567e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17768727f2f513aa27bd652a1d0976f0"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a17768727f2f513aa27bd652a1d0976f0">initialize</a> ()=0</td></tr>
@@ -170,40 +170,16 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a91962cdb643aa269d6b4de130411babd"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a91962cdb643aa269d6b4de130411babd">isEnabled</a> (<a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="../../d6/d21/class_input_source_factory.html">InputSourceFactory</a> *factory)</td></tr>
 <tr class="separator:a91962cdb643aa269d6b4de130411babd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
-Static Private Member Functions</h2></td></tr>
-<tr class="memitem:a54803cda53d7b26561b2ac75b19041af"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a54803cda53d7b26561b2ac75b19041af">loadPlugins</a> ()</td></tr>
-<tr class="separator:a54803cda53d7b26561b2ac75b19041af"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:afbd325bce5591d2bab7eb9fedbb7803d"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#afbd325bce5591d2bab7eb9fedbb7803d">m_path</a></td></tr>
-<tr class="separator:afbd325bce5591d2bab7eb9fedbb7803d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a097069a216e9de3d65976ceb5d089453"><td class="memItemLeft" align="right" valign="top">qint64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a097069a216e9de3d65976ceb5d089453">m_offset</a> = -1</td></tr>
-<tr class="separator:a097069a216e9de3d65976ceb5d089453"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acf83f34026b51088c5df00611bf60cca"><td class="memItemLeft" align="right" valign="top">QMap&lt; <a class="el" href="../../d9/d95/class_qmmp.html#aa4a16a069a893d4bf425a793b03d8291">Qmmp::MetaData</a>, QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#acf83f34026b51088c5df00611bf60cca">m_metaData</a></td></tr>
-<tr class="separator:acf83f34026b51088c5df00611bf60cca"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa37d484cab6c4934559af36cc847008a"><td class="memItemLeft" align="right" valign="top">QMap&lt; <a class="el" href="../../d9/d95/class_qmmp.html#ac807faa6265ad8c90cd566232a0b1613">Qmmp::TrackProperty</a>, QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#aa37d484cab6c4934559af36cc847008a">m_properties</a></td></tr>
-<tr class="separator:aa37d484cab6c4934559af36cc847008a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a96b2c76a2d9f28c9686cb8b8645bc812"><td class="memItemLeft" align="right" valign="top">QHash&lt; QString, QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a96b2c76a2d9f28c9686cb8b8645bc812">m_streamInfo</a></td></tr>
-<tr class="separator:a96b2c76a2d9f28c9686cb8b8645bc812"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a45d8f69895073bbcdb019f148bd0d50e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a45d8f69895073bbcdb019f148bd0d50e">m_hasMetaData</a> = false</td></tr>
-<tr class="separator:a45d8f69895073bbcdb019f148bd0d50e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a28fb326d82d8c466e54311b257c18f10"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a28fb326d82d8c466e54311b257c18f10">m_hasStreamInfo</a> = false</td></tr>
-<tr class="separator:a28fb326d82d8c466e54311b257c18f10"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-attribs"></a>
-Static Private Attributes</h2></td></tr>
-<tr class="memitem:ad902263fc3301ff943b2d9a88ebfebfb"><td class="memItemLeft" align="right" valign="top">static QList&lt; <a class="el" href="../../dc/db2/class_qmmp_plugin_cache.html">QmmpPluginCache</a> * &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#ad902263fc3301ff943b2d9a88ebfebfb">m_cache</a></td></tr>
-<tr class="separator:ad902263fc3301ff943b2d9a88ebfebfb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0cd165772d960638b9c0f3997aa321e0"><td class="memItemLeft" align="right" valign="top">static QStringList&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#a0cd165772d960638b9c0f3997aa321e0">m_disabledNames</a></td></tr>
-<tr class="separator:a0cd165772d960638b9c0f3997aa321e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade46448aef55cff1ec92e5ad434ba0a5"><td class="memItemLeft" align="right" valign="top">InputSourcePrivate *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d3d/class_input_source.html#ade46448aef55cff1ec92e5ad434ba0a5">d</a></td></tr>
+<tr class="separator:ade46448aef55cff1ec92e5ad434ba0a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The <a class="el" href="../../dc/d3d/class_input_source.html" title="The InputSource class provides the base interface class of transports. ">InputSource</a> class provides the base interface class of transports. </p>
 <dl class="section author"><dt>Author</dt><dd>Ilya Kotov <a href="#" onclick="location.href='mai'+'lto:'+'for'+'ko'+'tov'+'02'+'@ya'+'.r'+'u'; return false;">forko<span style="display: none;">.nosp@m.</span>tov0<span style="display: none;">.nosp@m.</span>2@ya.<span style="display: none;">.nosp@m.</span>ru</a> </dd></dl>
 
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00035">35</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
+<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00033">33</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a class="anchor" id="ad69411b863b42b3a5425f28fa3312a7a"></a>
 <div class="memitem">
@@ -243,6 +219,30 @@ Static Private Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a class="anchor" id="a09958a0275a39a619a5b64b3e86e76ed"></a>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual InputSource::~InputSource </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Destructor. </p>
 
 </div>
 </div>
@@ -426,7 +426,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a list of transport factories. </p>
 
-<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00283">MusicQmmpPluginWidget::loadPluginsInfo()</a>.</p>
+<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00284">MusicQmmpPluginWidget::loadPluginsInfo()</a>.</p>
 
 </div>
 </div>
@@ -458,7 +458,7 @@ Static Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00283">MusicQmmpPluginWidget::loadPluginsInfo()</a>.</p>
+<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00284">MusicQmmpPluginWidget::loadPluginsInfo()</a>.</p>
 
 </div>
 </div>
@@ -599,7 +599,7 @@ Static Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00063">MusicQmmpPluginItem::MusicQmmpPluginItem()</a>.</p>
+<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00060">MusicQmmpPluginItem::MusicQmmpPluginItem()</a>.</p>
 
 </div>
 </div>
@@ -650,29 +650,6 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Returns <b>true</b> if the transport is waiting more data; otherwise returns <b>false</b>. Reader should wait until this function returns <b>false</b>. Default implementation allways returns <b>false</b>. </p>
-
-</div>
-</div>
-<a class="anchor" id="a54803cda53d7b26561b2ac75b19041af"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void InputSource::loadPlugins </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
 
 </div>
 </div>
@@ -835,7 +812,7 @@ Static Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00128">MusicQmmpPluginItem::setEnabled()</a>.</p>
+<p>Referenced by <a class="el" href="../../d8/dec/musicpluginwidget_8cpp_source.html#l00125">MusicQmmpPluginItem::setEnabled()</a>.</p>
 
 </div>
 </div>
@@ -968,7 +945,7 @@ Static Private Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a class="anchor" id="ad902263fc3301ff943b2d9a88ebfebfb"></a>
+<a class="anchor" id="ade46448aef55cff1ec92e5ad434ba0a5"></a>
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
@@ -976,95 +953,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">QList&lt;<a class="el" href="../../dc/db2/class_qmmp_plugin_cache.html">QmmpPluginCache</a>*&gt;* InputSource::m_cache</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00195">195</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="a0cd165772d960638b9c0f3997aa321e0"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QStringList InputSource::m_disabledNames</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00196">196</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="a45d8f69895073bbcdb019f148bd0d50e"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool InputSource::m_hasMetaData = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00192">192</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="a28fb326d82d8c466e54311b257c18f10"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool InputSource::m_hasStreamInfo = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00192">192</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="acf83f34026b51088c5df00611bf60cca"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QMap&lt;<a class="el" href="../../d9/d95/class_qmmp.html#aa4a16a069a893d4bf425a793b03d8291">Qmmp::MetaData</a>, QString&gt; InputSource::m_metaData</td>
+          <td class="memname">InputSourcePrivate* InputSource::d</td>
         </tr>
       </table>
   </td>
@@ -1078,101 +967,13 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a class="anchor" id="a097069a216e9de3d65976ceb5d089453"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">qint64 InputSource::m_offset = -1</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00188">188</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="afbd325bce5591d2bab7eb9fedbb7803d"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QString InputSource::m_path</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00187">187</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="aa37d484cab6c4934559af36cc847008a"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QMap&lt;<a class="el" href="../../d9/d95/class_qmmp.html#ac807faa6265ad8c90cd566232a0b1613">Qmmp::TrackProperty</a>, QString&gt; InputSource::m_properties</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00190">190</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="a96b2c76a2d9f28c9686cb8b8645bc812"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QHash&lt;QString, QString&gt; InputSource::m_streamInfo</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../df/dd7/inputsource_8h_source.html#l00191">191</a> of file <a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a>.</p>
-
-</div>
-</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li>TTKThirdParty/TTKqmmp/qmmp/<a class="el" href="../../df/dd7/inputsource_8h_source.html">inputsource.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:57 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:26 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

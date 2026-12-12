@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -478,7 +478,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00430"></a><span class="lineno">  430</span>&#160;</div>
 <div class="line"><a name="l00431"></a><span class="lineno">  431</span>&#160;    width = qrspecCapacity[version].<a class="code" href="../../dc/da0/struct_q_rspec___capacity.html#af8a2a90900cef176ab483f664f2f7824">width</a>;</div>
 <div class="line"><a name="l00432"></a><span class="lineno">  432</span>&#160;    frame = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)(width * width));</div>
-<div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;    <span class="keywordflow">if</span>(frame == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00433"></a><span class="lineno">  433</span>&#160;    <span class="keywordflow">if</span>(frame == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00434"></a><span class="lineno">  434</span>&#160;</div>
 <div class="line"><a name="l00435"></a><span class="lineno">  435</span>&#160;    memset(frame, 0, (<span class="keywordtype">size_t</span>)(width * width));</div>
 <div class="line"><a name="l00436"></a><span class="lineno">  436</span>&#160;    <span class="comment">/* Finder pattern */</span></div>
@@ -554,7 +554,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;</div>
 <div class="line"><a name="l00507"></a><span class="lineno"><a class="line" href="../../d0/d23/qrspec_8h.html#a826fd999c8628c9a91ad2101887eab63">  507</a></span>&#160;<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *<a class="code" href="../../d7/d2e/qrspec_8c.html#a826fd999c8628c9a91ad2101887eab63">QRspec_newFrame</a>(<span class="keywordtype">int</span> version)</div>
 <div class="line"><a name="l00508"></a><span class="lineno">  508</span>&#160;{</div>
-<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;    <span class="keywordflow">if</span>(version &lt; 1 || version &gt; <a class="code" href="../../d3/dbf/qrencode_8h.html#ad9e0fe046aaa6dc0ef84e7982dc3693d">QRSPEC_VERSION_MAX</a>) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;    <span class="keywordflow">if</span>(version &lt; 1 || version &gt; <a class="code" href="../../d3/dbf/qrencode_8h.html#ad9e0fe046aaa6dc0ef84e7982dc3693d">QRSPEC_VERSION_MAX</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00510"></a><span class="lineno">  510</span>&#160;</div>
 <div class="line"><a name="l00511"></a><span class="lineno">  511</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="../../d7/d2e/qrspec_8c.html#a4a657bfe853a77d138189bb88d70c435">QRspec_createFrame</a>(version);</div>
 <div class="line"><a name="l00512"></a><span class="lineno">  512</span>&#160;}</div>
@@ -569,6 +569,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="struct_q_rspec___capacity_html_a6dd21331c64ef65310427ca28bf29777"><div class="ttname"><a href="../../dc/da0/struct_q_rspec___capacity.html#a6dd21331c64ef65310427ca28bf29777">QRspec_Capacity::words</a></div><div class="ttdeci">int words</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/d2e/qrspec_8c_source.html#l00043">qrspec.c:43</a></div></div>
 <div class="ttc" id="qrspec_8h_html"><div class="ttname"><a href="../../d0/d23/qrspec_8h.html">qrspec.h</a></div></div>
 <div class="ttc" id="struct_q_rspec___capacity_html_a379849c2096a48444813b7878ada4624"><div class="ttname"><a href="../../dc/da0/struct_q_rspec___capacity.html#a379849c2096a48444813b7878ada4624">QRspec_Capacity::ec</a></div><div class="ttdeci">int ec[4]</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/d2e/qrspec_8c_source.html#l00045">qrspec.c:45</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="qrspec_8c_html_aa6f506a291c45903fa015dc7249eac7d"><div class="ttname"><a href="../../d7/d2e/qrspec_8c.html#aa6f506a291c45903fa015dc7249eac7d">QRspec_getFormatInfo</a></div><div class="ttdeci">unsigned int QRspec_getFormatInfo(int mask, QRecLevel level)</div><div class="ttdoc">Return BCH encoded format information pattern. </div><div class="ttdef"><b>Definition:</b> <a href="../../d7/d2e/qrspec_8c_source.html#l00381">qrspec.c:381</a></div></div>
 <div class="ttc" id="qrencode_8h_html_a35d70229ba985c61bbdab27b0f65740e"><div class="ttname"><a href="../../d3/dbf/qrencode_8h.html#a35d70229ba985c61bbdab27b0f65740e">QRecLevel</a></div><div class="ttdeci">QRecLevel</div><div class="ttdoc">Level of error correction. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/dbf/qrencode_8h_source.html#l00126">qrencode.h:126</a></div></div>
 <div class="ttc" id="qrspec_8c_html_a6fd87cd1edd0d0ac2bfa4d63811a62f3"><div class="ttname"><a href="../../d7/d2e/qrspec_8c.html#a6fd87cd1edd0d0ac2bfa4d63811a62f3">QRspec_putAlignmentPattern</a></div><div class="ttdeci">static void QRspec_putAlignmentPattern(int version, unsigned char *frame, int width)</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/d2e/qrspec_8c_source.html#l00308">qrspec.c:308</a></div></div>
@@ -598,7 +599,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

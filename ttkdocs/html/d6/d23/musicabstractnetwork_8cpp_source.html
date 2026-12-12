@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -85,33 +85,41 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;</div>
 <div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;}</div>
 <div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;</div>
-<div class="line"><a name="l00009"></a><span class="lineno"><a class="line" href="../../da/d9c/class_music_abstract_network.html#ae77389fdb09a2838c30319954da8a34b">    9</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="../../da/d9c/class_music_abstract_network.html#ae77389fdb09a2838c30319954da8a34b">MusicAbstractNetwork::replyError</a>(QNetworkReply::NetworkError error)</div>
+<div class="line"><a name="l00009"></a><span class="lineno"><a class="line" href="../../da/d9c/class_music_abstract_network.html#ae13d02c3bd1ddd5eae1e9b2083c938c3">    9</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="../../da/d9c/class_music_abstract_network.html#ae13d02c3bd1ddd5eae1e9b2083c938c3">MusicAbstractNetwork::replyError</a>(QNetworkReply::NetworkError <a class="code" href="../../da/da8/structcode.html">code</a>)</div>
 <div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;{</div>
-<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;    <a class="code" href="../../d5/d2b/ttklogger_8h.html#a16e9b2113f7aa8a39af56725532fa835">TTK_ERROR_STREAM</a>(<span class="stringliteral">&quot;Abnormal network connection, module&quot;</span> &lt;&lt; <span class="keyword">this</span> &lt;&lt; <span class="stringliteral">&quot;code&quot;</span> &lt;&lt; error);</div>
-<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="comment">//    Q_EMIT downloadDataChanged({});</span></div>
-<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">deleteAll</a>();</div>
-<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;}</div>
-<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;</div>
-<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#ifndef QT_NO_SSL</span></div>
-<div class="line"><a name="l00017"></a><span class="lineno"><a class="line" href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">   17</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">MusicAbstractNetwork::sslErrors</a>(QNetworkReply* reply, <span class="keyword">const</span> QList&lt;QSslError&gt; &amp;errors)</div>
-<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;{</div>
-<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#a18740635df47218c74e5d59a6879b6e0">sslErrorsString</a>(reply, errors);</div>
-<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;<span class="comment">//    Q_EMIT downloadDataChanged({});</span></div>
-<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">deleteAll</a>();</div>
-<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;}</div>
-<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="class_t_t_k_abstract_network_html_ac97a7352cc7e16a054bf65785bfb3f2d"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">TTKAbstractNetwork::deleteAll</a></div><div class="ttdeci">virtual void deleteAll()</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dbd/ttkabstractnetwork_8cpp_source.html#l00025">ttkabstractnetwork.cpp:25</a></div></div>
-<div class="ttc" id="class_music_abstract_network_html_ae77389fdb09a2838c30319954da8a34b"><div class="ttname"><a href="../../da/d9c/class_music_abstract_network.html#ae77389fdb09a2838c30319954da8a34b">MusicAbstractNetwork::replyError</a></div><div class="ttdeci">virtual void replyError(QNetworkReply::NetworkError error) override</div><div class="ttdef"><b>Definition:</b> <a href="../../d6/d23/musicabstractnetwork_8cpp_source.html#l00009">musicabstractnetwork.cpp:9</a></div></div>
-<div class="ttc" id="class_music_abstract_network_html_a55c5004c230149962a6f57e2cf70b475"><div class="ttname"><a href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">MusicAbstractNetwork::sslErrors</a></div><div class="ttdeci">virtual void sslErrors(QNetworkReply *reply, const QList&lt; QSslError &gt; &amp;errors) override</div><div class="ttdef"><b>Definition:</b> <a href="../../d6/d23/musicabstractnetwork_8cpp_source.html#l00017">musicabstractnetwork.cpp:17</a></div></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;    <a class="code" href="../../d5/d2b/ttklogger_8h.html#a16e9b2113f7aa8a39af56725532fa835">TTK_ERROR_STREAM</a>(<span class="stringliteral">&quot;Abnormal network connection, module&quot;</span> &lt;&lt; <span class="keyword">this</span> &lt;&lt; <span class="stringliteral">&quot;code&quot;</span> &lt;&lt; code);</div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;    QNetworkReply *reply = <a class="code" href="../../d9/ddc/ttkqtglobal_8h.html#a200b3ddb7ac6363fa99d3c1b1aecddd3">TTKObjectCast</a>(QNetworkReply*, sender());</div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;    <span class="keywordflow">if</span>(reply)</div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;    {</div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;        <a class="code" href="../../d5/d2b/ttklogger_8h.html#a16e9b2113f7aa8a39af56725532fa835">TTK_ERROR_STREAM</a>(<span class="stringliteral">&quot;Abnormal network url is&quot;</span> &lt;&lt; reply-&gt;request().url());</div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;    }</div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;</div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;<span class="comment">//    Q_EMIT downloadDataChanged({});</span></div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">deleteAll</a>();</div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;}</div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="preprocessor">#ifndef QT_NO_SSL</span></div>
+<div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">   23</a></span>&#160;<span class="keywordtype">void</span> <a class="code" href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">MusicAbstractNetwork::sslErrors</a>(QNetworkReply* reply, <span class="keyword">const</span> QList&lt;QSslError&gt; &amp;errors)</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;{</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#a18740635df47218c74e5d59a6879b6e0">sslErrorsString</a>(reply, errors);</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="comment">//    Q_EMIT downloadDataChanged({});</span></div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">deleteAll</a>();</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;}</div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="class_t_t_k_abstract_network_html_ac97a7352cc7e16a054bf65785bfb3f2d"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#ac97a7352cc7e16a054bf65785bfb3f2d">TTKAbstractNetwork::deleteAll</a></div><div class="ttdeci">virtual void deleteAll()</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dbd/ttkabstractnetwork_8cpp_source.html#l00023">ttkabstractnetwork.cpp:23</a></div></div>
+<div class="ttc" id="class_music_abstract_network_html_ae13d02c3bd1ddd5eae1e9b2083c938c3"><div class="ttname"><a href="../../da/d9c/class_music_abstract_network.html#ae13d02c3bd1ddd5eae1e9b2083c938c3">MusicAbstractNetwork::replyError</a></div><div class="ttdeci">virtual void replyError(QNetworkReply::NetworkError code) override</div><div class="ttdef"><b>Definition:</b> <a href="../../d6/d23/musicabstractnetwork_8cpp_source.html#l00009">musicabstractnetwork.cpp:9</a></div></div>
+<div class="ttc" id="class_music_abstract_network_html_a55c5004c230149962a6f57e2cf70b475"><div class="ttname"><a href="../../da/d9c/class_music_abstract_network.html#a55c5004c230149962a6f57e2cf70b475">MusicAbstractNetwork::sslErrors</a></div><div class="ttdeci">virtual void sslErrors(QNetworkReply *reply, const QList&lt; QSslError &gt; &amp;errors) override</div><div class="ttdef"><b>Definition:</b> <a href="../../d6/d23/musicabstractnetwork_8cpp_source.html#l00023">musicabstractnetwork.cpp:23</a></div></div>
 <div class="ttc" id="class_music_abstract_network_html_a33404b4ec72ed9d594ea846524d17c5c"><div class="ttname"><a href="../../da/d9c/class_music_abstract_network.html#a33404b4ec72ed9d594ea846524d17c5c">MusicAbstractNetwork::MusicAbstractNetwork</a></div><div class="ttdeci">MusicAbstractNetwork(QObject *parent=nullptr)</div><div class="ttdef"><b>Definition:</b> <a href="../../d6/d23/musicabstractnetwork_8cpp_source.html#l00003">musicabstractnetwork.cpp:3</a></div></div>
+<div class="ttc" id="structcode_html"><div class="ttname"><a href="../../da/da8/structcode.html">code</a></div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d0d/inftrees_8h_source.html#l00024">inftrees.h:24</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_network_html"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html">TTKAbstractNetwork</a></div><div class="ttdoc">The class of the ttk abstract network. </div><div class="ttdef"><b>Definition:</b> <a href="../../d9/df6/ttkabstractnetwork_8h_source.html#l00045">ttkabstractnetwork.h:45</a></div></div>
 <div class="ttc" id="musicabstractnetwork_8h_html"><div class="ttname"><a href="../../d1/daa/musicabstractnetwork_8h.html">musicabstractnetwork.h</a></div></div>
 <div class="ttc" id="ttklogger_8h_html_a16e9b2113f7aa8a39af56725532fa835"><div class="ttname"><a href="../../d5/d2b/ttklogger_8h.html#a16e9b2113f7aa8a39af56725532fa835">TTK_ERROR_STREAM</a></div><div class="ttdeci">#define TTK_ERROR_STREAM(msg)</div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d2b/ttklogger_8h_source.html#l00076">ttklogger.h:76</a></div></div>
-<div class="ttc" id="class_t_t_k_abstract_network_html_a18740635df47218c74e5d59a6879b6e0"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#a18740635df47218c74e5d59a6879b6e0">TTKAbstractNetwork::sslErrorsString</a></div><div class="ttdeci">void sslErrorsString(QNetworkReply *reply, const QList&lt; QSslError &gt; &amp;errors)</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dbd/ttkabstractnetwork_8cpp_source.html#l00055">ttkabstractnetwork.cpp:55</a></div></div>
+<div class="ttc" id="class_t_t_k_abstract_network_html_a18740635df47218c74e5d59a6879b6e0"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#a18740635df47218c74e5d59a6879b6e0">TTKAbstractNetwork::sslErrorsString</a></div><div class="ttdeci">void sslErrorsString(QNetworkReply *reply, const QList&lt; QSslError &gt; &amp;errors)</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dbd/ttkabstractnetwork_8cpp_source.html#l00059">ttkabstractnetwork.cpp:59</a></div></div>
+<div class="ttc" id="ttkqtglobal_8h_html_a200b3ddb7ac6363fa99d3c1b1aecddd3"><div class="ttname"><a href="../../d9/ddc/ttkqtglobal_8h.html#a200b3ddb7ac6363fa99d3c1b1aecddd3">TTKObjectCast</a></div><div class="ttdeci">#define TTKObjectCast(x, y)</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/ddc/ttkqtglobal_8h_source.html#l00082">ttkqtglobal.h:82</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:53 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:21 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

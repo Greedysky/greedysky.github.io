@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -103,20 +103,20 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;<span class="preprocessor">#include &lt;QList&gt;</span></div>
 <div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d8/d30/qmmp_8h.html">qmmp.h</a>&quot;</span></div>
 <div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;</div>
-<div class="line"><a name="l00030"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html">   30</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a></div>
-<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;{</div>
-<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00036"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">   36</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">ModelCap</a></div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;    {</div>
-<div class="line"><a name="l00038"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3ea512fb7ac95aa85882b4babb95e0d8669">   38</a></span>&#160;        CreateRemove = 0x1, </div>
-<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3eaabd2f74875167ee09fb11c56740ef44c">   39</a></span>&#160;        Save = 0x2,         </div>
-<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3eac66a1854c18c3dd30676b6e411ffac46">   40</a></span>&#160;        DefaultCaps = CreateRemove | Save,</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;<span class="keyword">class </span>TagModelPrivate;</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;</div>
+<div class="line"><a name="l00032"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html">   32</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a></div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;{</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00038"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">   38</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">ModelCap</a></div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    {</div>
+<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3ea512fb7ac95aa85882b4babb95e0d8669">   40</a></span>&#160;        CreateRemove = 0x1  </div>
 <div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    };</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;    Q_DECLARE_FLAGS(ModelCaps, ModelCap)</div>
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;</div>
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    </div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    explicit <a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>(ModelCaps f = DefaultCaps);</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    virtual ~<a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>() = default;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    explicit <a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>(ModelCaps f = ModelCaps());</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    virtual ~<a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>();</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;</div>
 <div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    virtual QString <a class="code" href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a>() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> = 0;</div>
 <div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    virtual QList&lt;<a class="code" href="../../d9/d95/class_qmmp.html">Qmmp</a>::MetaData&gt; keys() const;</div>
@@ -130,25 +130,25 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    ModelCaps caps() const;</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;</div>
 <div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;private:</div>
-<div class="line"><a name="l00100"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#af851a54e65736de760bbb70173f9a6fe">  100</a></span>&#160;    ModelCaps m_f = DefaultCaps;</div>
+<div class="line"><a name="l00100"></a><span class="lineno"><a class="line" href="../../dc/d29/class_tag_model.html#a336d92527a1174e201a1e31e1de63b45">  100</a></span>&#160;    TagModelPrivate *d;</div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;};</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(<a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>::ModelCaps)</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(TagModel::ModelCaps)</div>
 <div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;</div>
 <div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="ttc" id="qmmp_8h_html"><div class="ttname"><a href="../../d8/d30/qmmp_8h.html">qmmp.h</a></div></div>
-<div class="ttc" id="class_tag_model_html"><div class="ttname"><a href="../../dc/d29/class_tag_model.html">TagModel</a></div><div class="ttdoc">The StateHandler class provides is the base interface class of tag editor. </div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00030">tagmodel.h:30</a></div></div>
+<div class="ttc" id="class_tag_model_html"><div class="ttname"><a href="../../dc/d29/class_tag_model.html">TagModel</a></div><div class="ttdoc">The StateHandler class provides is the base interface class of tag editor. </div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00032">tagmodel.h:32</a></div></div>
 <div class="ttc" id="http__parser_8c_html_a8f8f80d37794cde9472343e4487ba3eb"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a></div><div class="ttdeci">const char * name</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l00458">http_parser.c:458</a></div></div>
 <div class="ttc" id="musiclrcparser_8cpp_html_a4cb1b1f1ae3671d5c1818f9d4d20ea3b"><div class="ttname"><a href="../../d2/d5d/musiclrcparser_8cpp.html#a4cb1b1f1ae3671d5c1818f9d4d20ea3b">key</a></div><div class="ttdeci">static constexpr wchar_t key[]</div><div class="ttdef"><b>Definition:</b> <a href="../../d2/d5d/musiclrcparser_8cpp_source.html#l00031">musiclrcparser.cpp:31</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html_ae57db6e0c0f040f03506ccfc59947d30"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a></div><div class="ttdeci">#define QMMP_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../df/df6/qmmp__export_8h_source.html#l00029">qmmp_export.h:29</a></div></div>
-<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00233">zconf.h:233</a></div></div>
-<div class="ttc" id="class_tag_model_html_a5d8aa3bd7d8874b93644f9fd04b8ab3e"><div class="ttname"><a href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">TagModel::ModelCap</a></div><div class="ttdeci">ModelCap</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00036">tagmodel.h:36</a></div></div>
-<div class="ttc" id="class_qmmp_html"><div class="ttname"><a href="../../d9/d95/class_qmmp.html">Qmmp</a></div><div class="ttdoc">The Qmmp class stores global settings and enums. </div><div class="ttdef"><b>Definition:</b> <a href="../../d8/d30/qmmp_8h_source.html#l00089">qmmp.h:89</a></div></div>
+<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00241">zconf.h:241</a></div></div>
+<div class="ttc" id="class_tag_model_html_a5d8aa3bd7d8874b93644f9fd04b8ab3e"><div class="ttname"><a href="../../dc/d29/class_tag_model.html#a5d8aa3bd7d8874b93644f9fd04b8ab3e">TagModel::ModelCap</a></div><div class="ttdeci">ModelCap</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00038">tagmodel.h:38</a></div></div>
+<div class="ttc" id="class_qmmp_html"><div class="ttname"><a href="../../d9/d95/class_qmmp.html">Qmmp</a></div><div class="ttdoc">The Qmmp class stores global settings and enums. </div><div class="ttdef"><b>Definition:</b> <a href="../../d8/d30/qmmp_8h_source.html#l00090">qmmp.h:90</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

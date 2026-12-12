@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -175,7 +175,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;</div>
 <div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;  <span class="keywordtype">int</span> i, j, sr,root,iprim;</div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;  rs = NULL;</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;  rs = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;  <span class="comment">/* Check parameter ranges */</span></div>
 <div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;  <span class="keywordflow">if</span>(symsize &lt; 0 || symsize &gt; (<span class="keywordtype">int</span>)(8*<span class="keyword">sizeof</span>(<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a>))){</div>
 <div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;    <span class="keywordflow">goto</span> done;</div>
@@ -191,7 +191,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;    <span class="keywordflow">goto</span> done; <span class="comment">/* Too much padding */</span></div>
 <div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;</div>
 <div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;  rs = (<a class="code" href="../../db/df2/struct___r_s.html">RS</a> *)<a class="code" href="../../d4/d49/zutil_8c.html#a0659e28c2a1d3b0b2f8c3564c6645f9c">calloc</a>(1,<span class="keyword">sizeof</span>(<a class="code" href="../../db/df2/struct___r_s.html">RS</a>));</div>
-<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;  <span class="keywordflow">if</span>(rs == NULL)</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;  <span class="keywordflow">if</span>(rs == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    <span class="keywordflow">goto</span> done;</div>
 <div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;</div>
 <div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a046c7e4ece716d243101048247f6cde4">mm</a> = symsize;</div>
@@ -199,16 +199,16 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a10c7fe66a2d97af43c41881c5c24ce92">pad</a> = pad;</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;</div>
 <div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a> = (<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a>)*(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#ab5663729b99e9ff8f7969e916fda2627">nn</a>+1));</div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a> == NULL){</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>){</div>
 <div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs);</div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    rs = NULL;</div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    rs = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;    <span class="keywordflow">goto</span> done;</div>
 <div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;  }</div>
 <div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#af3406fa5684f5c96c2cd523522959c47">index_of</a> = (<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a>)*(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#ab5663729b99e9ff8f7969e916fda2627">nn</a>+1));</div>
-<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#af3406fa5684f5c96c2cd523522959c47">index_of</a> == NULL){</div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#af3406fa5684f5c96c2cd523522959c47">index_of</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>){</div>
 <div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a>);</div>
 <div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs);</div>
-<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    rs = NULL;</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    rs = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    <span class="keywordflow">goto</span> done;</div>
 <div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;  }</div>
 <div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;</div>
@@ -229,17 +229,17 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a>);</div>
 <div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#af3406fa5684f5c96c2cd523522959c47">index_of</a>);</div>
 <div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs);</div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    rs = NULL;</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    rs = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <span class="keywordflow">goto</span> done;</div>
 <div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160;  }</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;</div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;  <span class="comment">/* Form RS code generator polynomial from its roots */</span></div>
 <div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#aa6785d02605d937bcb035e62936cc245">genpoly</a> = (<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../d3/d91/rscode_8c.html#ae91c9d70e1e2c8b657e51de1fff60ada">data_t</a>)*(nroots+1));</div>
-<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#aa6785d02605d937bcb035e62936cc245">genpoly</a> == NULL){</div>
+<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;  <span class="keywordflow">if</span>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#aa6785d02605d937bcb035e62936cc245">genpoly</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>){</div>
 <div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#a998f0e035861187dd6fbef37ca5789ac">alpha_to</a>);</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#af3406fa5684f5c96c2cd523522959c47">index_of</a>);</div>
 <div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(rs);</div>
-<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;    rs = NULL;</div>
+<div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;    rs = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;    <span class="keywordflow">goto</span> done;</div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;  }</div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;  rs-&gt;<a class="code" href="../../db/df2/struct___r_s.html#ab9c03761dfc23661efaeba22fb60fc96">fcr</a> = fcr;</div>
@@ -354,6 +354,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="config_8h_html"><div class="ttname"><a href="../../db/d16/config_8h.html">config.h</a></div></div>
 <div class="ttc" id="struct___r_s_html"><div class="ttname"><a href="../../db/df2/struct___r_s.html">_RS</a></div><div class="ttdoc">Reed-Solomon codec control block. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/d91/rscode_8c_source.html#l00042">rscode.c:42</a></div></div>
 <div class="ttc" id="rscode_8h_html"><div class="ttname"><a href="../../d1/d2f/rscode_8h.html">rscode.h</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="struct___r_s_html_af0655eabb9315ddd69493cf9e476bcb8"><div class="ttname"><a href="../../db/df2/struct___r_s.html#af0655eabb9315ddd69493cf9e476bcb8">_RS::iprim</a></div><div class="ttdeci">int iprim</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/d91/rscode_8c_source.html#l00051">rscode.c:51</a></div></div>
 <div class="ttc" id="rscode_8c_html_a5f5b4d84f10e6a71bef7c65548a8e317"><div class="ttname"><a href="../../d3/d91/rscode_8c.html#a5f5b4d84f10e6a71bef7c65548a8e317">NROOTS</a></div><div class="ttdeci">#define NROOTS</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/d91/rscode_8c_source.html#l00072">rscode.c:72</a></div></div>
 <div class="ttc" id="rscode_8c_html_a90fbc87e4b99a54543c8f37087cb4f03"><div class="ttname"><a href="../../d3/d91/rscode_8c.html#a90fbc87e4b99a54543c8f37087cb4f03">GENPOLY</a></div><div class="ttdeci">#define GENPOLY</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/d91/rscode_8c_source.html#l00071">rscode.c:71</a></div></div>
@@ -380,7 +381,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

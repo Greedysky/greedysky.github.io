@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -125,20 +125,21 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;        TopList,         </div>
 <div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        ArtistList,      </div>
 <div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;        MovieList,       </div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    };</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../d2/da6/class_music_category_config_manager.html">MusicCategoryConfigManager</a>(<span class="keyword">const</span> QString &amp;<a class="code" href="../../d2/d5d/musiclrcparser_8cpp.html#a4cb1b1f1ae3671d5c1818f9d4d20ea3b">key</a>);</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d9/d1d/class_t_t_k_abstract_xml.html#a70089f2cedc552864996a04ee9469ee3">fromFile</a>(Category type);</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">readBuffer</a>(MusicResultsCategoryList &amp;items) <span class="keyword">override</span> <span class="keyword">final</span>;</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;</div>
-<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;<span class="keyword">private</span>:</div>
-<div class="line"><a name="l00076"></a><span class="lineno"><a class="line" href="../../d2/da6/class_music_category_config_manager.html#a7b598c860715777737e766eb707a746e">   76</a></span>&#160;    QString <a class="code" href="../../d2/da6/class_music_category_config_manager.html#a7b598c860715777737e766eb707a746e">m_type</a>;</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;};</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;<span class="preprocessor">#endif // MUSICCATEGORYCONFIGMANAGER_H</span></div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        SkinList,        </div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    };</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../d2/da6/class_music_category_config_manager.html">MusicCategoryConfigManager</a>(<span class="keyword">const</span> QString &amp;server);</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d9/d1d/class_t_t_k_abstract_xml.html#a70089f2cedc552864996a04ee9469ee3">fromFile</a>(Category type);</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">readBuffer</a>(MusicResultsCategoryList &amp;items) <span class="keyword">override</span> <span class="keyword">final</span>;</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00077"></a><span class="lineno"><a class="line" href="../../d2/da6/class_music_category_config_manager.html#af210a01024adafa2ce64ea285dc7e867">   77</a></span>&#160;    QString <a class="code" href="../../d2/da6/class_music_category_config_manager.html#af210a01024adafa2ce64ea285dc7e867">m_queryServer</a>;</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;};</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;<span class="preprocessor">#endif // MUSICCATEGORYCONFIGMANAGER_H</span></div>
 <div class="ttc" id="ttkmoduleexport_8h_html_a1901ac8ec2858494367d44f9a048f597"><div class="ttname"><a href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a></div><div class="ttdeci">#define TTK_MODULE_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/db0/ttkmoduleexport_8h_source.html#l00027">ttkmoduleexport.h:27</a></div></div>
 <div class="ttc" id="struct_music_results_category_item_html_a552c52b18c5e9439b467cafe09674418"><div class="ttname"><a href="../../d2/dd7/struct_music_results_category_item.html#a552c52b18c5e9439b467cafe09674418">MusicResultsCategoryItem::m_value</a></div><div class="ttdeci">QString m_value</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00030">musiccategoryconfigmanager.h:30</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_xml_html"><div class="ttname"><a href="../../d9/d1d/class_t_t_k_abstract_xml.html">TTKAbstractXml</a></div><div class="ttdoc">The class of the ttk xml interface. </div><div class="ttdef"><b>Definition:</b> <a href="../../db/dad/ttkabstractxml_8h_source.html#l00105">ttkabstractxml.h:105</a></div></div>
@@ -149,17 +150,16 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="struct_music_results_category_html"><div class="ttname"><a href="../../df/d78/struct_music_results_category.html">MusicResultsCategory</a></div><div class="ttdoc">The class of the results category core. </div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00038">musiccategoryconfigmanager.h:38</a></div></div>
 <div class="ttc" id="struct_music_results_category_html_a59deaf436f84a927a8f003af758903a3"><div class="ttname"><a href="../../df/d78/struct_music_results_category.html#a59deaf436f84a927a8f003af758903a3">MusicResultsCategory::m_category</a></div><div class="ttdeci">QString m_category</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00040">musiccategoryconfigmanager.h:40</a></div></div>
 <div class="ttc" id="ttkabstractxml_8h_html"><div class="ttname"><a href="../../db/dad/ttkabstractxml_8h.html">ttkabstractxml.h</a></div></div>
-<div class="ttc" id="musiclrcparser_8cpp_html_a4cb1b1f1ae3671d5c1818f9d4d20ea3b"><div class="ttname"><a href="../../d2/d5d/musiclrcparser_8cpp.html#a4cb1b1f1ae3671d5c1818f9d4d20ea3b">key</a></div><div class="ttdeci">static constexpr wchar_t key[]</div><div class="ttdef"><b>Definition:</b> <a href="../../d2/d5d/musiclrcparser_8cpp_source.html#l00031">musiclrcparser.cpp:31</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_read_interface_html_a09d752d73de63ccc90ccaa360aff5d47"><div class="ttname"><a href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">TTKAbstractReadInterface::readBuffer</a></div><div class="ttdeci">virtual bool readBuffer(T &amp;items)=0</div></div>
 <div class="ttc" id="class_music_category_config_manager_html"><div class="ttname"><a href="../../d2/da6/class_music_category_config_manager.html">MusicCategoryConfigManager</a></div><div class="ttdoc">The class of the category config manager. </div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00049">musiccategoryconfigmanager.h:49</a></div></div>
+<div class="ttc" id="class_music_category_config_manager_html_af210a01024adafa2ce64ea285dc7e867"><div class="ttname"><a href="../../d2/da6/class_music_category_config_manager.html#af210a01024adafa2ce64ea285dc7e867">MusicCategoryConfigManager::m_queryServer</a></div><div class="ttdeci">QString m_queryServer</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00077">musiccategoryconfigmanager.h:77</a></div></div>
 <div class="ttc" id="struct_music_results_category_item_html"><div class="ttname"><a href="../../d2/dd7/struct_music_results_category_item.html">MusicResultsCategoryItem</a></div><div class="ttdoc">The class of the results category item. </div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00027">musiccategoryconfigmanager.h:27</a></div></div>
 <div class="ttc" id="struct_music_results_category_html_a7738f41ec2471afbf9bae783eb80974a"><div class="ttname"><a href="../../df/d78/struct_music_results_category.html#a7738f41ec2471afbf9bae783eb80974a">MusicResultsCategory::m_items</a></div><div class="ttdeci">MusicResultsCategoryItemList m_items</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00041">musiccategoryconfigmanager.h:41</a></div></div>
-<div class="ttc" id="class_music_category_config_manager_html_a7b598c860715777737e766eb707a746e"><div class="ttname"><a href="../../d2/da6/class_music_category_config_manager.html#a7b598c860715777737e766eb707a746e">MusicCategoryConfigManager::m_type</a></div><div class="ttdeci">QString m_type</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/dfd/musiccategoryconfigmanager_8h_source.html#l00076">musiccategoryconfigmanager.h:76</a></div></div>
 <div class="ttc" id="musiccategoryconfigmanager_8h_html_ab1cfbb431c3b7ce861110e9c25d00525"><div class="ttname"><a href="../../d4/dfd/musiccategoryconfigmanager_8h.html#ab1cfbb431c3b7ce861110e9c25d00525">TTK_DECLARE_LIST</a></div><div class="ttdeci">TTK_DECLARE_LIST(MusicResultsCategoryItem)</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:53 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:21 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

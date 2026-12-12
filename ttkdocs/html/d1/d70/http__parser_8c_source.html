@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -1628,12 +1628,12 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01549"></a><span class="lineno"> 1549</span>&#160;</div>
 <div class="line"><a name="l01550"></a><span class="lineno"> 1550</span>&#160;              p_cr = (<span class="keyword">const</span> <span class="keywordtype">char</span>*) memchr(p, <a class="code" href="../../d1/d70/http__parser_8c.html#a876ce77f3c672c7162658151e648389e">CR</a>, limit);</div>
 <div class="line"><a name="l01551"></a><span class="lineno"> 1551</span>&#160;              p_lf = (<span class="keyword">const</span> <span class="keywordtype">char</span>*) memchr(p, <a class="code" href="../../d1/d70/http__parser_8c.html#a350c9d6cb81908d59427ee96844d1a9c">LF</a>, limit);</div>
-<div class="line"><a name="l01552"></a><span class="lineno"> 1552</span>&#160;              <span class="keywordflow">if</span> (p_cr != NULL) {</div>
-<div class="line"><a name="l01553"></a><span class="lineno"> 1553</span>&#160;                <span class="keywordflow">if</span> (p_lf != NULL &amp;&amp; p_cr &gt;= p_lf)</div>
+<div class="line"><a name="l01552"></a><span class="lineno"> 1552</span>&#160;              <span class="keywordflow">if</span> (p_cr != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
+<div class="line"><a name="l01553"></a><span class="lineno"> 1553</span>&#160;                <span class="keywordflow">if</span> (p_lf != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> &amp;&amp; p_cr &gt;= p_lf)</div>
 <div class="line"><a name="l01554"></a><span class="lineno"> 1554</span>&#160;                  p = p_lf;</div>
 <div class="line"><a name="l01555"></a><span class="lineno"> 1555</span>&#160;                <span class="keywordflow">else</span></div>
 <div class="line"><a name="l01556"></a><span class="lineno"> 1556</span>&#160;                  p = p_cr;</div>
-<div class="line"><a name="l01557"></a><span class="lineno"> 1557</span>&#160;              } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code" href="../../d1/d70/http__parser_8c.html#a9469bcba57388aacbc39962b86bea28b">UNLIKELY</a>(p_lf != NULL)) {</div>
+<div class="line"><a name="l01557"></a><span class="lineno"> 1557</span>&#160;              } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code" href="../../d1/d70/http__parser_8c.html#a9469bcba57388aacbc39962b86bea28b">UNLIKELY</a>(p_lf != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>)) {</div>
 <div class="line"><a name="l01558"></a><span class="lineno"> 1558</span>&#160;                p = p_lf;</div>
 <div class="line"><a name="l01559"></a><span class="lineno"> 1559</span>&#160;              } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01560"></a><span class="lineno"> 1560</span>&#160;                p = data + len;</div>
@@ -2469,7 +2469,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l02390"></a><span class="lineno"> 2390</span>&#160;</div>
 <div class="line"><a name="l02391"></a><span class="lineno"> 2391</span>&#160;  <span class="keywordflow">if</span> (u-&gt;<a class="code" href="../../dc/d03/structhttp__parser__url.html#a77af61a480f11c41938810dd76ca49eb">field_set</a> &amp; (1 &lt;&lt; <a class="code" href="../../d0/dd7/http__parser_8h.html#a9ca1f91c2958091e2ac9e9b2f903d4eba357b6dc1326ed55be377b0d839e8ca0f">UF_PORT</a>)) {</div>
 <div class="line"><a name="l02392"></a><span class="lineno"> 2392</span>&#160;    <span class="comment">/* Don&#39;t bother with endp; we&#39;ve already validated the string */</span></div>
-<div class="line"><a name="l02393"></a><span class="lineno"> 2393</span>&#160;    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> v = strtoul(buf + u-&gt;<a class="code" href="../../dc/d03/structhttp__parser__url.html#ac3df6af15d5359ccb5efbec7f8ebdc3b">field_data</a>[<a class="code" href="../../d0/dd7/http__parser_8h.html#a9ca1f91c2958091e2ac9e9b2f903d4eba357b6dc1326ed55be377b0d839e8ca0f">UF_PORT</a>].<a class="code" href="../../dc/d03/structhttp__parser__url.html#a6510826f3aa9a1100ac5f714323edeb1">off</a>, NULL, 10);</div>
+<div class="line"><a name="l02393"></a><span class="lineno"> 2393</span>&#160;    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> v = strtoul(buf + u-&gt;<a class="code" href="../../dc/d03/structhttp__parser__url.html#ac3df6af15d5359ccb5efbec7f8ebdc3b">field_data</a>[<a class="code" href="../../d0/dd7/http__parser_8h.html#a9ca1f91c2958091e2ac9e9b2f903d4eba357b6dc1326ed55be377b0d839e8ca0f">UF_PORT</a>].<a class="code" href="../../dc/d03/structhttp__parser__url.html#a6510826f3aa9a1100ac5f714323edeb1">off</a>, <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, 10);</div>
 <div class="line"><a name="l02394"></a><span class="lineno"> 2394</span>&#160;</div>
 <div class="line"><a name="l02395"></a><span class="lineno"> 2395</span>&#160;    <span class="comment">/* Ports have a max value of 2^16 */</span></div>
 <div class="line"><a name="l02396"></a><span class="lineno"> 2396</span>&#160;    <span class="keywordflow">if</span> (v &gt; 0xffff) {</div>
@@ -2576,6 +2576,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="http__parser_8h_html_ab6b306ef981f5e21bb41ea2c2dbe8cd9af0eea4f6920c6ff5c68cdd1f2e27d044"><div class="ttname"><a href="../../d0/dd7/http__parser_8h.html#ab6b306ef981f5e21bb41ea2c2dbe8cd9af0eea4f6920c6ff5c68cdd1f2e27d044">F_CONNECTION_UPGRADE</a></div><div class="ttdef"><b>Definition:</b> <a href="../../d0/dd7/http__parser_8h_source.html#l00139">http_parser.h:139</a></div></div>
 <div class="ttc" id="http__parser_8c_html_a977faf512b3cce7ff1253ea51dfd7d81"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#a977faf512b3cce7ff1253ea51dfd7d81">IS_NUM</a></div><div class="ttdeci">#define IS_NUM(c)</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l00412">http_parser.c:412</a></div></div>
 <div class="ttc" id="http__parser_8c_html_adc6e5733fc3c22f0a7b2914188c49c90a85e4e4637f2bc962302e1ba3a3f5f769"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#adc6e5733fc3c22f0a7b2914188c49c90a85e4e4637f2bc962302e1ba3a3f5f769">s_header_field_start</a></div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l00325">http_parser.c:325</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="http__parser_8c_html_a055a4e6834f07a0898a1802230852775"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#a055a4e6834f07a0898a1802230852775">http_parser_settings_init</a></div><div class="ttdeci">void http_parser_settings_init(http_parser_settings *settings)</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l02149">http_parser.c:2149</a></div></div>
 <div class="ttc" id="structhttp__parser_html_ac5b254b99c6472ca19ae1f426758ce75"><div class="ttname"><a href="../../d1/d04/structhttp__parser.html#ac5b254b99c6472ca19ae1f426758ce75">http_parser::header_state</a></div><div class="ttdeci">unsigned int header_state</div><div class="ttdef"><b>Definition:</b> <a href="../../d0/dd7/http__parser_8h_source.html#l00211">http_parser.h:211</a></div></div>
 <div class="ttc" id="http__parser_8c_html_a30b263f03d96d31497fac23df89edbd9a5fb1d7942e84b93ef936ba99bdca3f08"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#a30b263f03d96d31497fac23df89edbd9a5fb1d7942e84b93ef936ba99bdca3f08">h_matching_upgrade</a></div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l00373">http_parser.c:373</a></div></div>
@@ -2725,7 +2726,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

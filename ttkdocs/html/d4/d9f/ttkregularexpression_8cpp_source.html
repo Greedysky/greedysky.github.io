@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -223,27 +223,27 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;}</div>
 <div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;</div>
 <div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;<span class="preprocessor">#if TTK_QT_VERSION_CHECK(5,0,0)</span></div>
-<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;<span class="keyword">const</span> QRegularExpression &amp;<a class="code" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">TTKRegularExpression::value</a>() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div>
+<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;<span class="keyword">const</span> QRegularExpression&amp; <a class="code" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">TTKRegularExpression::value</a>() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div>
 <div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;<span class="preprocessor">#else</span></div>
-<div class="line"><a name="l00149"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">  149</a></span>&#160;<span class="keyword">const</span> QRegExp &amp;<a class="code" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">TTKRegularExpression::value</a>() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div>
+<div class="line"><a name="l00149"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">  149</a></span>&#160;<span class="keyword">const</span> QRegExp&amp; <a class="code" href="../../d3/d5e/class_t_t_k_regular_expression.html#ab8848a4f6a2209f706c5a6b212faea03">TTKRegularExpression::value</a>() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div>
 <div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;{</div>
 <div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    <span class="keywordflow">return</span> m_regular;</div>
 <div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;}</div>
 <div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;</div>
 <div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;<span class="preprocessor">#if TTK_QT_VERSION_CHECK(5,0,0)</span></div>
-<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;TTKRegularExpression::operator QRegularExpression &amp;()</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;TTKRegularExpression::operator QRegularExpression&amp;()</div>
 <div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;#<span class="keywordflow">else</span></div>
-<div class="line"><a name="l00158"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#aa4fec01ff42ef52b9a5abb7df91e6e0e">  158</a></span>&#160;TTKRegularExpression::operator QRegExp &amp;()</div>
+<div class="line"><a name="l00158"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#aa4fec01ff42ef52b9a5abb7df91e6e0e">  158</a></span>&#160;TTKRegularExpression::operator QRegExp&amp;()</div>
 <div class="line"><a name="l00159"></a><span class="lineno">  159</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;{</div>
 <div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;    <span class="keywordflow">return</span> m_regular;</div>
 <div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;}</div>
 <div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;</div>
 <div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;<span class="preprocessor">#if TTK_QT_VERSION_CHECK(5,0,0)</span></div>
-<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;TTKRegularExpression::operator <span class="keyword">const</span> QRegularExpression &amp;() <span class="keyword">const</span></div>
+<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160;TTKRegularExpression::operator <span class="keyword">const</span> QRegularExpression&amp;() <span class="keyword">const</span></div>
 <div class="line"><a name="l00166"></a><span class="lineno">  166</span>&#160;#<span class="keywordflow">else</span></div>
-<div class="line"><a name="l00167"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#a6b7cfc21d8fdb4d6cf4e48eaa43571f6">  167</a></span>&#160;TTKRegularExpression::operator <span class="keyword">const</span> QRegExp &amp;() <span class="keyword">const</span></div>
+<div class="line"><a name="l00167"></a><span class="lineno"><a class="line" href="../../d3/d5e/class_t_t_k_regular_expression.html#a6b7cfc21d8fdb4d6cf4e48eaa43571f6">  167</a></span>&#160;TTKRegularExpression::operator <span class="keyword">const</span> QRegExp&amp;() <span class="keyword">const</span></div>
 <div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;<span class="preprocessor">#endif</span></div>
 <div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;{</div>
 <div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    <span class="keywordflow">return</span> m_regular;</div>
@@ -264,14 +264,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="class_t_t_k_regular_expression_html_af034175b4fbe0e4412d6a752b99c21c1"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#af034175b4fbe0e4412d6a752b99c21c1">TTKRegularExpression::isCaseSensitivity</a></div><div class="ttdeci">bool isCaseSensitivity() const </div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d9f/ttkregularexpression_8cpp_source.html#l00117">ttkregularexpression.cpp:117</a></div></div>
 <div class="ttc" id="class_t_t_k_regular_expression_html_a3c23706063d26ccb3e032c8609190053"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#a3c23706063d26ccb3e032c8609190053">TTKRegularExpression::escape</a></div><div class="ttdeci">static QString escape(const QString &amp;str)</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d9f/ttkregularexpression_8cpp_source.html#l00137">ttkregularexpression.cpp:137</a></div></div>
 <div class="ttc" id="class_t_t_k_regular_expression_html_a04a1c29cd324d7ceebc7fae2789fb14e"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#a04a1c29cd324d7ceebc7fae2789fb14e">TTKRegularExpression::match</a></div><div class="ttdeci">int match(const QString &amp;str, int pos=0)</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d9f/ttkregularexpression_8cpp_source.html#l00069">ttkregularexpression.cpp:69</a></div></div>
-<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00233">zconf.h:233</a></div></div>
+<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00241">zconf.h:241</a></div></div>
 <div class="ttc" id="class_t_t_k_regular_expression_html_a218ef37f5b0cae01747e151fdf926716"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#a218ef37f5b0cae01747e151fdf926716">TTKRegularExpression::capturedLength</a></div><div class="ttdeci">int capturedLength() const </div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d9f/ttkregularexpression_8cpp_source.html#l00088">ttkregularexpression.cpp:88</a></div></div>
 <div class="ttc" id="class_t_t_k_regular_expression_html_af29a6ea152f447efc72d3b84001f2239"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#af29a6ea152f447efc72d3b84001f2239">TTKRegularExpression::m_regular</a></div><div class="ttdeci">QRegExp m_regular</div><div class="ttdef"><b>Definition:</b> <a href="../../da/d12/ttkregularexpression_8h_source.html#l00126">ttkregularexpression.h:126</a></div></div>
 <div class="ttc" id="class_t_t_k_regular_expression_html_afd281cc6f88c9b9eb7603d60a4866dbd"><div class="ttname"><a href="../../d3/d5e/class_t_t_k_regular_expression.html#afd281cc6f88c9b9eb7603d60a4866dbd">TTKRegularExpression::setCaseSensitivity</a></div><div class="ttdeci">void setCaseSensitivity(bool v)</div><div class="ttdef"><b>Definition:</b> <a href="../../d4/d9f/ttkregularexpression_8cpp_source.html#l00127">ttkregularexpression.cpp:127</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:53 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:21 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

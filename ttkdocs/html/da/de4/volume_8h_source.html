@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -108,64 +108,67 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;{</div>
 <div class="line"><a name="l00033"></a><span class="lineno"><a class="line" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">   33</a></span>&#160;    <span class="keywordtype">int</span> left = 0;  </div>
 <div class="line"><a name="l00034"></a><span class="lineno"><a class="line" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">   34</a></span>&#160;    <span class="keywordtype">int</span> right = 0; </div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;};</div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;</div>
-<div class="line"><a name="l00038"></a><span class="lineno"><a class="line" href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">   38</a></span>&#160;<span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code" href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">operator==</a>(<span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v1, <span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v2)</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;{</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;    <span class="keywordflow">return</span> v1.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> == v2.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> &amp;&amp; v1.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a> == v2.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a>;</div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;}</div>
-<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;</div>
-<div class="line"><a name="l00043"></a><span class="lineno"><a class="line" href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">   43</a></span>&#160;<span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code" href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">operator!=</a>(<span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v1, <span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v2)</div>
-<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;{</div>
-<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <span class="keywordflow">return</span> v1.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> != v2.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> || v1.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a> != v2.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a>;</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;}</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;</div>
-<div class="line"><a name="l00051"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html">   51</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../d7/d83/class_volume.html">Volume</a> : <span class="keyword">public</span> QObject</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;{</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    Q_OBJECT</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00058"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">   58</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">VolumeFlag</a></div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    {</div>
-<div class="line"><a name="l00060"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55ea0d9175bdb9e845db28e1f9cdf9ea4568">   60</a></span>&#160;        IsMuteSupported = 0x1, </div>
-<div class="line"><a name="l00061"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55ea6fd51491fe5642582362436a9b0abc6b">   61</a></span>&#160;        HasNotifySignal = 0x2, </div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    };</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    Q_DECLARE_FLAGS(VolumeFlags, VolumeFlag)</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;    </div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    virtual ~<a class="code" href="../../d7/d83/class_volume.html">Volume</a>() = default;</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    virtual <span class="keywordtype">void</span> setVolume(<a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;volume) = 0;</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;    virtual <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> volume() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> = 0;</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    virtual <span class="keywordtype">bool</span> isMuted() const;</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    virtual <span class="keywordtype">void</span> setMuted(<span class="keywordtype">bool</span> mute);</div>
-<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    virtual VolumeFlags <a class="code" href="../../d0/dd7/http__parser_8h.html#ab6b306ef981f5e21bb41ea2c2dbe8cd9">flags</a>() const;</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;</div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;signals:</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    <span class="keywordtype">void</span> changed();</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;private:</div>
-<div class="line"><a name="l00102"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a32b5390cf345184adc791289ebf86568">  102</a></span>&#160;    <span class="keywordtype">bool</span> m_mutedInternal = false;</div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;};</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;};</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;</div>
+<div class="line"><a name="l00037"></a><span class="lineno"><a class="line" href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">   37</a></span>&#160;<span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code" href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">operator==</a>(<span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v1, <span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v2)</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;{</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    <span class="keywordflow">return</span> v1.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> == v2.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> &amp;&amp; v1.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a> == v2.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a>;</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;}</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;</div>
+<div class="line"><a name="l00042"></a><span class="lineno"><a class="line" href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">   42</a></span>&#160;<span class="keyword">inline</span> <span class="keywordtype">bool</span> <a class="code" href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">operator!=</a>(<span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v1, <span class="keyword">const</span> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;v2)</div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;{</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <span class="keywordflow">return</span> v1.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> != v2.<a class="code" href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">left</a> || v1.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a> != v2.<a class="code" href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">right</a>;</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;}</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;<span class="keyword">class </span>VolumePrivate;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;</div>
+<div class="line"><a name="l00052"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html">   52</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../d7/d83/class_volume.html">Volume</a> : <span class="keyword">public</span> QObject</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;{</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00059"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">   59</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">VolumeFlag</a></div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    {</div>
+<div class="line"><a name="l00061"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55ea0d9175bdb9e845db28e1f9cdf9ea4568">   61</a></span>&#160;        IsMuteSupported = 0x1, </div>
+<div class="line"><a name="l00062"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55ea6fd51491fe5642582362436a9b0abc6b">   62</a></span>&#160;        HasNotifySignal = 0x2, </div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    };</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    Q_DECLARE_FLAGS(VolumeFlags, VolumeFlag)</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    </div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    <a class="code" href="../../d7/d83/class_volume.html">Volume</a>();</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;    virtual ~Volume();</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    virtual <span class="keywordtype">void</span> setVolume(<a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> &amp;volume) = 0;</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    virtual <a class="code" href="../../da/d87/struct_volume_settings.html">VolumeSettings</a> volume() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> = 0;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    virtual <span class="keywordtype">bool</span> isMuted() const;</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    virtual <span class="keywordtype">void</span> setMuted(<span class="keywordtype">bool</span> mute);</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    virtual VolumeFlags <a class="code" href="../../d0/dd7/http__parser_8h.html#ab6b306ef981f5e21bb41ea2c2dbe8cd9">flags</a>() const;</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;signals:</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;    <span class="keywordtype">void</span> changed();</div>
 <div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;</div>
-<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(<a class="code" href="../../d7/d83/class_volume.html">Volume</a>::VolumeFlags)</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;</div>
-<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="volume_8h_html_a4ab818c7410e21e8fb8c3adc3e13b33a"><div class="ttname"><a href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">operator==</a></div><div class="ttdeci">bool operator==(const VolumeSettings &amp;v1, const VolumeSettings &amp;v2)</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00038">volume.h:38</a></div></div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;private:</div>
+<div class="line"><a name="l00107"></a><span class="lineno"><a class="line" href="../../d7/d83/class_volume.html#a0fe2382dc73c40c4817577e99ecec913">  107</a></span>&#160;    VolumePrivate *d;</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;};</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(Volume::VolumeFlags)</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="volume_8h_html_a4ab818c7410e21e8fb8c3adc3e13b33a"><div class="ttname"><a href="../../da/de4/volume_8h.html#a4ab818c7410e21e8fb8c3adc3e13b33a">operator==</a></div><div class="ttdeci">bool operator==(const VolumeSettings &amp;v1, const VolumeSettings &amp;v2)</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00037">volume.h:37</a></div></div>
 <div class="ttc" id="struct_volume_settings_html"><div class="ttname"><a href="../../da/d87/struct_volume_settings.html">VolumeSettings</a></div><div class="ttdoc">The VolumeSettings structure stores volume levels. </div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00031">volume.h:31</a></div></div>
 <div class="ttc" id="http__parser_8h_html_ab6b306ef981f5e21bb41ea2c2dbe8cd9"><div class="ttname"><a href="../../d0/dd7/http__parser_8h.html#ab6b306ef981f5e21bb41ea2c2dbe8cd9">flags</a></div><div class="ttdeci">flags</div><div class="ttdef"><b>Definition:</b> <a href="../../d0/dd7/http__parser_8h_source.html#l00135">http_parser.h:135</a></div></div>
-<div class="ttc" id="class_volume_html"><div class="ttname"><a href="../../d7/d83/class_volume.html">Volume</a></div><div class="ttdoc">The Volume class provides asbtract volume interface. </div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00051">volume.h:51</a></div></div>
-<div class="ttc" id="class_volume_html_a509d08208672144b93988bc741eea55e"><div class="ttname"><a href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">Volume::VolumeFlag</a></div><div class="ttdeci">VolumeFlag</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00058">volume.h:58</a></div></div>
+<div class="ttc" id="class_volume_html"><div class="ttname"><a href="../../d7/d83/class_volume.html">Volume</a></div><div class="ttdoc">The Volume class provides asbtract volume interface. </div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00052">volume.h:52</a></div></div>
+<div class="ttc" id="class_volume_html_a509d08208672144b93988bc741eea55e"><div class="ttname"><a href="../../d7/d83/class_volume.html#a509d08208672144b93988bc741eea55e">Volume::VolumeFlag</a></div><div class="ttdeci">VolumeFlag</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00059">volume.h:59</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html">qmmp_export.h</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html_ae57db6e0c0f040f03506ccfc59947d30"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a></div><div class="ttdeci">#define QMMP_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../df/df6/qmmp__export_8h_source.html#l00029">qmmp_export.h:29</a></div></div>
 <div class="ttc" id="struct_volume_settings_html_afee17a240a59fe3e33a6f66ffe314441"><div class="ttname"><a href="../../da/d87/struct_volume_settings.html#afee17a240a59fe3e33a6f66ffe314441">VolumeSettings::right</a></div><div class="ttdeci">int right</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00034">volume.h:34</a></div></div>
 <div class="ttc" id="struct_volume_settings_html_a4e6400fe7a1a51efc0f4040451a5c902"><div class="ttname"><a href="../../da/d87/struct_volume_settings.html#a4e6400fe7a1a51efc0f4040451a5c902">VolumeSettings::left</a></div><div class="ttdeci">int left</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00033">volume.h:33</a></div></div>
-<div class="ttc" id="volume_8h_html_a28f47c6fd17fd2ea480bff4d41627d78"><div class="ttname"><a href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">operator!=</a></div><div class="ttdeci">bool operator!=(const VolumeSettings &amp;v1, const VolumeSettings &amp;v2)</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00043">volume.h:43</a></div></div>
-<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00233">zconf.h:233</a></div></div>
+<div class="ttc" id="volume_8h_html_a28f47c6fd17fd2ea480bff4d41627d78"><div class="ttname"><a href="../../da/de4/volume_8h.html#a28f47c6fd17fd2ea480bff4d41627d78">operator!=</a></div><div class="ttdeci">bool operator!=(const VolumeSettings &amp;v1, const VolumeSettings &amp;v2)</div><div class="ttdef"><b>Definition:</b> <a href="../../da/de4/volume_8h_source.html#l00042">volume.h:42</a></div></div>
+<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00241">zconf.h:241</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -100,88 +100,99 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;<span class="preprocessor">#ifndef METADATAMODEL_H</span></div>
 <div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="preprocessor">#define METADATAMODEL_H</span></div>
 <div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;</div>
-<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;<span class="preprocessor">#include &lt;QCoreApplication&gt;</span></div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;<span class="preprocessor">#include &lt;QPixmap&gt;</span></div>
-<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="preprocessor">#include &lt;QVariant&gt;</span></div>
-<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;<span class="preprocessor">#include &lt;QFlags&gt;</span></div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;<span class="preprocessor">#include &lt;QPixmap&gt;</span></div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;<span class="preprocessor">#include &lt;QVariant&gt;</span></div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="preprocessor">#include &lt;QFileInfo&gt;</span></div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;<span class="preprocessor">#include &lt;QCoreApplication&gt;</span></div>
 <div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d1/dbf/tagmodel_8h.html">tagmodel.h</a>&quot;</span></div>
 <div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d9/deb/regularexpression_8h.html">regularexpression.h</a>&quot;</span></div>
 <div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;</div>
-<div class="line"><a name="l00034"></a><span class="lineno"><a class="line" href="../../dd/d7d/class_meta_data_item.html">   34</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a></div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;{</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>(<span class="keyword">const</span> QString &amp;<a class="code" href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a>, <span class="keyword">const</span> QVariant &amp;value, <span class="keyword">const</span> QString &amp;<a class="code" href="../../d7/de7/namespace_t_t_k_1_1_string.html#a1c9078716d51249e5eba2ae794b2fc73">suffix</a> = QString());</div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keyword">const</span> QString &amp;<a class="code" href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <span class="keywordtype">void</span> setName(<span class="keyword">const</span> QString &amp;name);</div>
-<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    <span class="keyword">const</span> QVariant &amp;value() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordtype">void</span> setValue(<span class="keyword">const</span> QString &amp;value);</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keyword">const</span> QString &amp;<a class="code" href="../../d7/de7/namespace_t_t_k_1_1_string.html#a1c9078716d51249e5eba2ae794b2fc73">suffix</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <span class="keywordtype">void</span> setSuffix(<span class="keyword">const</span> QString &amp;suffix);</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;<span class="keyword">private</span>:</div>
-<div class="line"><a name="l00070"></a><span class="lineno"><a class="line" href="../../dd/d7d/class_meta_data_item.html#ab9e9eb00d918bc2e2eb0930d3fc77c6a">   70</a></span>&#160;    QString m_name, <a class="code" href="../../dd/d7d/class_meta_data_item.html#ab9e9eb00d918bc2e2eb0930d3fc77c6a">m_suffix</a>;</div>
-<div class="line"><a name="l00071"></a><span class="lineno"><a class="line" href="../../dd/d7d/class_meta_data_item.html#ad2e2c2ebd903641dfbc6d6024bb7903e">   71</a></span>&#160;    QVariant <a class="code" href="../../dd/d7d/class_meta_data_item.html#ad2e2c2ebd903641dfbc6d6024bb7903e">m_value</a>;</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;</div>
-<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;};</div>
-<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;</div>
-<div class="line"><a name="l00078"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html">   78</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a></div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;{</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00084"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">   84</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">DialogHint</a></div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    {</div>
-<div class="line"><a name="l00086"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7a6b738f6dd228d236cfabee52ef46c326">   86</a></span>&#160;        IsCoverEditable = 0x1,      </div>
-<div class="line"><a name="l00087"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ad29f876a181b54ba5a074035b0ccf44e">   87</a></span>&#160;        CompletePropertyList = 0x2, </div>
-<div class="line"><a name="l00088"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ab4d0e012f076ddba7fd12ab7bff046aa">   88</a></span>&#160;        IsCueEditable = 0x4         </div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    };</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    Q_DECLARE_FLAGS(DialogHints, DialogHint)</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    </div>
-<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    explicit <a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a>(<span class="keywordtype">bool</span> readOnly, DialogHints hints = DialogHints());</div>
-<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    virtual ~<a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a>() = default;</div>
+<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;<span class="keyword">class </span>MetaDataItemPrivate;</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;</div>
+<div class="line"><a name="l00036"></a><span class="lineno"><a class="line" href="../../dd/d7d/class_meta_data_item.html">   36</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a></div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;{</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>(<span class="keyword">const</span> QString &amp;<a class="code" href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a>, <span class="keyword">const</span> QVariant &amp;value, <span class="keyword">const</span> QString &amp;<a class="code" href="../../d7/de7/namespace_t_t_k_1_1_string.html#a1c9078716d51249e5eba2ae794b2fc73">suffix</a> = QString());</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>(<span class="keyword">const</span> <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &amp;other);</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>(<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &amp;&amp;other) noexcept;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    ~<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>();</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&amp; operator=(<span class="keyword">const</span> <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &amp;other);</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&amp; operator=(<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &amp;&amp;other) noexcept;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keyword">const</span> QString &amp;<a class="code" href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keywordtype">void</span> setName(<span class="keyword">const</span> QString &amp;name);</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keyword">const</span> QVariant &amp;value() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <span class="keywordtype">void</span> setValue(<span class="keyword">const</span> QVariant &amp;value);</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keyword">const</span> QString &amp;<a class="code" href="../../d7/de7/namespace_t_t_k_1_1_string.html#a1c9078716d51249e5eba2ae794b2fc73">suffix</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="keywordtype">void</span> setSuffix(<span class="keyword">const</span> QString &amp;suffix);</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00079"></a><span class="lineno"><a class="line" href="../../dd/d7d/class_meta_data_item.html#ae5e0cd48bb457d526f12df0c504d0d6a">   79</a></span>&#160;    MetaDataItemPrivate *<a class="code" href="../../dd/d7d/class_meta_data_item.html#ae5e0cd48bb457d526f12df0c504d0d6a">d</a>;</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;};</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;<span class="keyword">class </span>MetaDataModelPrivate;</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;</div>
+<div class="line"><a name="l00088"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html">   88</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a></div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;{</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00094"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">   94</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">DialogHint</a></div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;    {</div>
+<div class="line"><a name="l00096"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7a6b738f6dd228d236cfabee52ef46c326">   96</a></span>&#160;        IsCoverEditable = 0x1,      </div>
+<div class="line"><a name="l00097"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ad29f876a181b54ba5a074035b0ccf44e">   97</a></span>&#160;        CompletePropertyList = 0x2, </div>
+<div class="line"><a name="l00098"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ab4d0e012f076ddba7fd12ab7bff046aa">   98</a></span>&#160;        IsCueEditable = 0x4,        </div>
+<div class="line"><a name="l00099"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7a19eeddf5be805124ed92eada098a7609">   99</a></span>&#160;        IsLyricsEditable = 0x08     </div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    };</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    Q_DECLARE_FLAGS(DialogHints, DialogHint)</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;</div>
-<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    virtual QList&lt;<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&gt; extraProperties() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a>;</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    virtual QList&lt;<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&gt; descriptions() const;</div>
-<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    virtual QList&lt;<a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>*&gt; tags() const;</div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;    virtual QImage cover() const;</div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    virtual <span class="keywordtype">void</span> setCover(const QImage &amp;img);</div>
-<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    virtual <span class="keywordtype">void</span> removeCover();</div>
-<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160;    virtual QString coverPath() const;</div>
-<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    virtual QString cue() const;</div>
-<div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;    virtual <span class="keywordtype">void</span> setCue(const QString &amp;content);</div>
-<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;    virtual <span class="keywordtype">void</span> removeCue();</div>
-<div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;    virtual QString lyrics() const;</div>
-<div class="line"><a name="l00157"></a><span class="lineno">  157</span>&#160;    <span class="keywordtype">bool</span> isReadOnly() const;</div>
-<div class="line"><a name="l00161"></a><span class="lineno">  161</span>&#160;    const DialogHints &amp;dialogHints() const;</div>
-<div class="line"><a name="l00162"></a><span class="lineno">  162</span>&#160;</div>
-<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;protected:</div>
-<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;    <span class="keywordtype">void</span> setDialogHints(const DialogHints &amp;hints);</div>
-<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160;    <span class="keywordtype">void</span> setReadOnly(<span class="keywordtype">bool</span> readOnly);</div>
-<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;</div>
-<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;private:</div>
-<div class="line"><a name="l00175"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a0b62d20419e454a34e428d8dfae519cc">  175</a></span>&#160;    <span class="keywordtype">bool</span> m_readOnly;</div>
-<div class="line"><a name="l00176"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#a1c684eaf693a00f87d79cc85961256fb">  176</a></span>&#160;    DialogHints m_dialogHints;</div>
-<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;</div>
-<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;};</div>
-<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;</div>
-<div class="line"><a name="l00180"></a><span class="lineno">  180</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(<a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a>::DialogHints)</div>
-<div class="line"><a name="l00181"></a><span class="lineno">  181</span>&#160;</div>
-<div class="line"><a name="l00182"></a><span class="lineno">  182</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="class_meta_data_item_html"><div class="ttname"><a href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a></div><div class="ttdoc">Container of extra file/track property. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00034">metadatamodel.h:34</a></div></div>
-<div class="ttc" id="class_meta_data_item_html_ab9e9eb00d918bc2e2eb0930d3fc77c6a"><div class="ttname"><a href="../../dd/d7d/class_meta_data_item.html#ab9e9eb00d918bc2e2eb0930d3fc77c6a">MetaDataItem::m_suffix</a></div><div class="ttdeci">QString m_suffix</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00070">metadatamodel.h:70</a></div></div>
-<div class="ttc" id="class_tag_model_html"><div class="ttname"><a href="../../dc/d29/class_tag_model.html">TagModel</a></div><div class="ttdoc">The StateHandler class provides is the base interface class of tag editor. </div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00030">tagmodel.h:30</a></div></div>
-<div class="ttc" id="class_meta_data_model_html"><div class="ttname"><a href="../../df/dff/class_meta_data_model.html">MetaDataModel</a></div><div class="ttdoc">The MetaDataModel is the base interface class of metadata access. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00078">metadatamodel.h:78</a></div></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;    </div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;    explicit <a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a>(<span class="keywordtype">bool</span> readOnly, DialogHints hints = DialogHints());</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    virtual ~<a class="code" href="../../df/dff/class_meta_data_model.html">MetaDataModel</a>();</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    virtual QList&lt;<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&gt; extraProperties() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a>;</div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    virtual QList&lt;<a class="code" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a>&gt; descriptions() const;</div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    virtual QList&lt;<a class="code" href="../../dc/d29/class_tag_model.html">TagModel</a>*&gt; tags() const;</div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    virtual QImage cover() const;</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160;    virtual <span class="keywordtype">void</span> setCover(const QImage &amp;img);</div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;    virtual <span class="keywordtype">void</span> removeCover();</div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;    virtual QString coverPath() const;</div>
+<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    virtual QString cue() const;</div>
+<div class="line"><a name="l00156"></a><span class="lineno">  156</span>&#160;    virtual <span class="keywordtype">void</span> setCue(const QString &amp;content);</div>
+<div class="line"><a name="l00160"></a><span class="lineno">  160</span>&#160;    virtual <span class="keywordtype">void</span> removeCue();</div>
+<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;    virtual QString lyrics() const;</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;    virtual <span class="keywordtype">void</span> setLyrics(const QString &amp;content);</div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    virtual <span class="keywordtype">void</span> removeLyrics();</div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;    <span class="keywordtype">bool</span> isReadOnly() const;</div>
+<div class="line"><a name="l00183"></a><span class="lineno">  183</span>&#160;    const DialogHints &amp;dialogHints() const;</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160;</div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;protected:</div>
+<div class="line"><a name="l00189"></a><span class="lineno">  189</span>&#160;    <span class="keywordtype">void</span> setDialogHints(const DialogHints &amp;hints);</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;    <span class="keywordtype">void</span> setReadOnly(<span class="keywordtype">bool</span> readOnly);</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;private:</div>
+<div class="line"><a name="l00197"></a><span class="lineno"><a class="line" href="../../df/dff/class_meta_data_model.html#ace8454a3fcae732f9f3f8d0fb200c0fa">  197</a></span>&#160;    MetaDataModelPrivate *d;</div>
+<div class="line"><a name="l00198"></a><span class="lineno">  198</span>&#160;</div>
+<div class="line"><a name="l00199"></a><span class="lineno">  199</span>&#160;};</div>
+<div class="line"><a name="l00200"></a><span class="lineno">  200</span>&#160;</div>
+<div class="line"><a name="l00201"></a><span class="lineno">  201</span>&#160;Q_DECLARE_OPERATORS_FOR_FLAGS(MetaDataModel::DialogHints)</div>
+<div class="line"><a name="l00202"></a><span class="lineno">  202</span>&#160;</div>
+<div class="line"><a name="l00203"></a><span class="lineno">  203</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="class_meta_data_item_html"><div class="ttname"><a href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a></div><div class="ttdoc">Container of extra file/track property. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00036">metadatamodel.h:36</a></div></div>
+<div class="ttc" id="class_tag_model_html"><div class="ttname"><a href="../../dc/d29/class_tag_model.html">TagModel</a></div><div class="ttdoc">The StateHandler class provides is the base interface class of tag editor. </div><div class="ttdef"><b>Definition:</b> <a href="../../d1/dbf/tagmodel_8h_source.html#l00032">tagmodel.h:32</a></div></div>
+<div class="ttc" id="class_meta_data_item_html_ae5e0cd48bb457d526f12df0c504d0d6a"><div class="ttname"><a href="../../dd/d7d/class_meta_data_item.html#ae5e0cd48bb457d526f12df0c504d0d6a">MetaDataItem::d</a></div><div class="ttdeci">MetaDataItemPrivate * d</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00079">metadatamodel.h:79</a></div></div>
+<div class="ttc" id="class_meta_data_model_html"><div class="ttname"><a href="../../df/dff/class_meta_data_model.html">MetaDataModel</a></div><div class="ttdoc">The MetaDataModel is the base interface class of metadata access. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00088">metadatamodel.h:88</a></div></div>
 <div class="ttc" id="http__parser_8c_html_a8f8f80d37794cde9472343e4487ba3eb"><div class="ttname"><a href="../../d1/d70/http__parser_8c.html#a8f8f80d37794cde9472343e4487ba3eb">name</a></div><div class="ttdeci">const char * name</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/d70/http__parser_8c_source.html#l00458">http_parser.c:458</a></div></div>
 <div class="ttc" id="namespace_t_t_k_1_1_string_html_a1c9078716d51249e5eba2ae794b2fc73"><div class="ttname"><a href="../../d7/de7/namespace_t_t_k_1_1_string.html#a1c9078716d51249e5eba2ae794b2fc73">TTK::String::suffix</a></div><div class="ttdeci">TTK_MODULE_EXPORT QString suffix(const QString &amp;name)</div><div class="ttdef"><b>Definition:</b> <a href="../../da/dca/musicstringutils_8cpp_source.html#l00046">musicstringutils.cpp:46</a></div></div>
 <div class="ttc" id="tagmodel_8h_html"><div class="ttname"><a href="../../d1/dbf/tagmodel_8h.html">tagmodel.h</a></div></div>
-<div class="ttc" id="class_meta_data_model_html_a503a67178079347a4a382e18d54e7fe7"><div class="ttname"><a href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">MetaDataModel::DialogHint</a></div><div class="ttdeci">DialogHint</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00084">metadatamodel.h:84</a></div></div>
+<div class="ttc" id="class_meta_data_model_html_a503a67178079347a4a382e18d54e7fe7"><div class="ttname"><a href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">MetaDataModel::DialogHint</a></div><div class="ttdeci">DialogHint</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00094">metadatamodel.h:94</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html_ae57db6e0c0f040f03506ccfc59947d30"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a></div><div class="ttdeci">#define QMMP_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../df/df6/qmmp__export_8h_source.html#l00029">qmmp_export.h:29</a></div></div>
 <div class="ttc" id="regularexpression_8h_html"><div class="ttname"><a href="../../d9/deb/regularexpression_8h.html">regularexpression.h</a></div></div>
-<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00233">zconf.h:233</a></div></div>
-<div class="ttc" id="class_meta_data_item_html_ad2e2c2ebd903641dfbc6d6024bb7903e"><div class="ttname"><a href="../../dd/d7d/class_meta_data_item.html#ad2e2c2ebd903641dfbc6d6024bb7903e">MetaDataItem::m_value</a></div><div class="ttdeci">QVariant m_value</div><div class="ttdef"><b>Definition:</b> <a href="../../d3/db0/metadatamodel_8h_source.html#l00071">metadatamodel.h:71</a></div></div>
+<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00241">zconf.h:241</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -102,53 +102,53 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;</div>
 <div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../df/df6/qmmp__export_8h.html">qmmp_export.h</a>&quot;</span></div>
 <div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;</div>
-<div class="line"><a name="l00029"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html">   29</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a></div>
-<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;{</div>
-<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00035"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">   35</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">Bands</a></div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;    {</div>
-<div class="line"><a name="l00037"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220afe5b2f74c1fa7f423e6e010af361ca4b">   37</a></span>&#160;        EQ_BANDS_10 = 10, </div>
-<div class="line"><a name="l00038"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220a4883142d1258d35fe3597c233bc84433">   38</a></span>&#160;        EQ_BANDS_15 = 15, </div>
-<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220a06051ad19c7d5ef31a9b40e6fe866fe3">   39</a></span>&#160;        EQ_BANDS_25 = 25, </div>
-<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220ac50fab673c4442fb5ff5007a44faa29f">   40</a></span>&#160;        EQ_BANDS_31 = 31  </div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    };</div>
-<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>(<span class="keyword">const</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;other);</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>(Bands bands = EQ_BANDS_10);</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordtype">bool</span> isEnabled() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keywordtype">double</span> gain(<span class="keywordtype">int</span> chan) <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keywordtype">double</span> preamp() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <span class="keywordtype">int</span> bands() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keywordtype">bool</span> twoPasses() <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="keywordtype">void</span> setEnabled(<span class="keywordtype">bool</span> enabled = <span class="keyword">true</span>);</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordtype">void</span> setGain(<span class="keywordtype">int</span> band, <span class="keywordtype">double</span> gain);</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <span class="keywordtype">void</span> setPreamp(<span class="keywordtype">double</span> preamp);</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keywordtype">void</span> setTwoPasses(<span class="keywordtype">bool</span> enabled = <span class="keyword">true</span>);</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;operator=(<span class="keyword">const</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;s);</div>
-<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../dd/db4/ttkoptional_8h.html#aa68e1347fa7215f8a5dd768494041f44">operator==</a>(<span class="keyword">const</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;s) <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../dd/db4/ttkoptional_8h.html#a0815f80d781eb43300f008b9975f81e3">operator!=</a>(<span class="keyword">const</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;s) <span class="keyword">const</span>;</div>
-<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;</div>
-<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;<span class="keyword">private</span>:</div>
-<div class="line"><a name="l00105"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a860a64f2f6252b761d7c0f4bda0a72b5">  105</a></span>&#160;    <span class="keywordtype">double</span> m_gains[31] = { 0 };</div>
-<div class="line"><a name="l00106"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#accc0e62082bab44dd5e208b6bf769d2d">  106</a></span>&#160;    <span class="keywordtype">double</span> m_preamp = 0;</div>
-<div class="line"><a name="l00107"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a160e8869160ce2c857af91b2457f9e22">  107</a></span>&#160;    <span class="keywordtype">bool</span> m_is_enabled = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00108"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a07b5862a338cff75785ee4b7d295644a">  108</a></span>&#160;    <span class="keywordtype">int</span> m_bands = 0;</div>
-<div class="line"><a name="l00109"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a4090958bbf1d02a93ad4174bf1036e8c">  109</a></span>&#160;    <span class="keywordtype">bool</span> m_two_passes = <span class="keyword">false</span>;</div>
-<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;</div>
-<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;};</div>
-<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;</div>
-<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="ttkoptional_8h_html_aa68e1347fa7215f8a5dd768494041f44"><div class="ttname"><a href="../../dd/db4/ttkoptional_8h.html#aa68e1347fa7215f8a5dd768494041f44">operator==</a></div><div class="ttdeci">bool operator==(const TTKOptional&lt; T &gt; &amp;v, const T &amp;other)</div><div class="ttdef"><b>Definition:</b> <a href="../../dd/db4/ttkoptional_8h_source.html#l00144">ttkoptional.h:144</a></div></div>
-<div class="ttc" id="class_eq_settings_html"><div class="ttname"><a href="../../dd/dc4/class_eq_settings.html">EqSettings</a></div><div class="ttdoc">The EqSettings class helps to work with equalizer settings. </div><div class="ttdef"><b>Definition:</b> <a href="../../d8/da7/eqsettings_8h_source.html#l00029">eqsettings.h:29</a></div></div>
-<div class="ttc" id="ttkoptional_8h_html_a0815f80d781eb43300f008b9975f81e3"><div class="ttname"><a href="../../dd/db4/ttkoptional_8h.html#a0815f80d781eb43300f008b9975f81e3">operator!=</a></div><div class="ttdeci">bool operator!=(const TTKOptional&lt; T &gt; &amp;v, const T &amp;other)</div><div class="ttdef"><b>Definition:</b> <a href="../../dd/db4/ttkoptional_8h_source.html#l00156">ttkoptional.h:156</a></div></div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="keyword">class </span>EqSettingsPrivate;</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;</div>
+<div class="line"><a name="l00031"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html">   31</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a></div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;{</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00037"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">   37</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">Bands</a></div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    {</div>
+<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220afe5b2f74c1fa7f423e6e010af361ca4b">   39</a></span>&#160;        EQ_BANDS_10 = 10, </div>
+<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220a4883142d1258d35fe3597c233bc84433">   40</a></span>&#160;        EQ_BANDS_15 = 15, </div>
+<div class="line"><a name="l00041"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220a06051ad19c7d5ef31a9b40e6fe866fe3">   41</a></span>&#160;        EQ_BANDS_25 = 25, </div>
+<div class="line"><a name="l00042"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220ac50fab673c4442fb5ff5007a44faa29f">   42</a></span>&#160;        EQ_BANDS_31 = 31  </div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;    };</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>(<span class="keyword">const</span> <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;other);</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>(<a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;&amp;other) noexcept;</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    explicit <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>(Bands bands = EQ_BANDS_10);</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    ~<a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>();</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;    <span class="keywordtype">bool</span> isEnabled() <a class="code" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a>;</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    <span class="keywordtype">double</span> gain(<span class="keywordtype">int</span> chan) const;</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;    <span class="keywordtype">double</span> preamp() const;</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;    <span class="keywordtype">int</span> bands() const;</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;    <span class="keywordtype">bool</span> twoPasses() const;</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    <span class="keywordtype">void</span> setEnabled(<span class="keywordtype">bool</span> enabled = true);</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordtype">void</span> setGain(<span class="keywordtype">int</span> band, <span class="keywordtype">double</span> gain);</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    <span class="keywordtype">void</span> setPreamp(<span class="keywordtype">double</span> preamp);</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="keywordtype">void</span> setTwoPasses(<span class="keywordtype">bool</span> enabled = true);</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>&amp; operator=(const <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;other);</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a>&amp; operator=(<a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;&amp;other) noexcept;</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;    <span class="keywordtype">bool</span> operator==(const <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;other) const;</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <span class="keywordtype">bool</span> operator!=(const <a class="code" href="../../dd/dc4/class_eq_settings.html">EqSettings</a> &amp;other) const;</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;private:</div>
+<div class="line"><a name="l00113"></a><span class="lineno"><a class="line" href="../../dd/dc4/class_eq_settings.html#aa8ad7bd6b87337beb8194ac40a9983b9">  113</a></span>&#160;    EqSettingsPrivate *d;</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;};</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="class_eq_settings_html"><div class="ttname"><a href="../../dd/dc4/class_eq_settings.html">EqSettings</a></div><div class="ttdoc">The EqSettings class helps to work with equalizer settings. </div><div class="ttdef"><b>Definition:</b> <a href="../../d8/da7/eqsettings_8h_source.html#l00031">eqsettings.h:31</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html">qmmp_export.h</a></div></div>
 <div class="ttc" id="qmmp__export_8h_html_ae57db6e0c0f040f03506ccfc59947d30"><div class="ttname"><a href="../../df/df6/qmmp__export_8h.html#ae57db6e0c0f040f03506ccfc59947d30">QMMP_EXPORT</a></div><div class="ttdeci">#define QMMP_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../df/df6/qmmp__export_8h_source.html#l00029">qmmp_export.h:29</a></div></div>
-<div class="ttc" id="class_eq_settings_html_a9621906b51fc2d5ab038074929dfa220"><div class="ttname"><a href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">EqSettings::Bands</a></div><div class="ttdeci">Bands</div><div class="ttdef"><b>Definition:</b> <a href="../../d8/da7/eqsettings_8h_source.html#l00035">eqsettings.h:35</a></div></div>
+<div class="ttc" id="class_eq_settings_html_a9621906b51fc2d5ab038074929dfa220"><div class="ttname"><a href="../../dd/dc4/class_eq_settings.html#a9621906b51fc2d5ab038074929dfa220">EqSettings::Bands</a></div><div class="ttdeci">Bands</div><div class="ttdef"><b>Definition:</b> <a href="../../d8/da7/eqsettings_8h_source.html#l00037">eqsettings.h:37</a></div></div>
+<div class="ttc" id="zconf_8h_html_a2c212835823e3c54a8ab6d95c652660e"><div class="ttname"><a href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a></div><div class="ttdeci">#define const</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d95/zconf_8h_source.html#l00241">zconf.h:241</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

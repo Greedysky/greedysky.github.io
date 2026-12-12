@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -154,21 +154,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;</div>
 <div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        <span class="keywordflow">if</span>(<a class="code" href="../../dd/d2f/musicsettingmanager_8h.html#aa4b1c2dd92254ebaec27b4f02b2fa404">G_SETTING_PTR</a>-&gt;value(<a class="code" href="../../db/d01/class_music_setting_manager.html#a197ee2f5b421c06504a70793a16d6611a0e49daf60fdd73f6d0a4d6c31c9c0254">MusicSettingManager::OtherWriteAlbumCover</a>).toBool())</div>
 <div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        {</div>
-<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <span class="keywordflow">if</span>(bytes.isEmpty())</div>
-<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;            {</div>
-<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;                <a class="code" href="../../d5/d2b/ttklogger_8h.html#a16e9b2113f7aa8a39af56725532fa835">TTK_ERROR_STREAM</a>(<span class="stringliteral">&quot;Input byte data is empty&quot;</span>);</div>
-<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            }</div>
-<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;            <span class="keywordflow">else</span></div>
-<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;            {</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;                meta.<a class="code" href="../../d9/d9a/class_music_song_meta.html#a5c97fcdf29a43e22386f1a7eacfe8614">setCover</a>(bytes);</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;            }</div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        }</div>
-<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        meta.<a class="code" href="../../d9/d9a/class_music_song_meta.html#a048defe96f8f491794e61acfd1ebf2ec">save</a>();</div>
-<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;        <a class="code" href="../../d5/d2b/ttklogger_8h.html#a9fa285d0a923aa0f4f5a9e5052ed5e0e">TTK_INFO_STREAM</a>(<span class="stringliteral">&quot;Write tag has finished&quot;</span>);</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    }</div>
-<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;</div>
-<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;    Q_EMIT <a class="code" href="../../d6/d1e/class_music_download_meta_data_request.html#a7da6b217db39a6c56dde6452075da0d6">finished</a>();</div>
-<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;}</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            meta.<a class="code" href="../../d9/d9a/class_music_song_meta.html#a5c97fcdf29a43e22386f1a7eacfe8614">setCover</a>(bytes);</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        }</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        meta.<a class="code" href="../../d9/d9a/class_music_song_meta.html#a048defe96f8f491794e61acfd1ebf2ec">save</a>();</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;        <a class="code" href="../../d5/d2b/ttklogger_8h.html#a9fa285d0a923aa0f4f5a9e5052ed5e0e">TTK_INFO_STREAM</a>(<span class="stringliteral">&quot;Write tag has finished&quot;</span>);</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    }</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    Q_EMIT <a class="code" href="../../d6/d1e/class_music_download_meta_data_request.html#a7da6b217db39a6c56dde6452075da0d6">finished</a>();</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;}</div>
 <div class="ttc" id="class_music_song_meta_html_a5cfefcf522f6d66e5a39063714715c34"><div class="ttname"><a href="../../d9/d9a/class_music_song_meta.html#a5cfefcf522f6d66e5a39063714715c34">MusicSongMeta::comment</a></div><div class="ttdeci">QString comment() noexcept</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/db1/musicsongmeta_8cpp_source.html#l00102">musicsongmeta.cpp:102</a></div></div>
 <div class="ttc" id="class_music_abstract_download_request_html_a9a2f5590045788ebbd4447e15630098d"><div class="ttname"><a href="../../d0/de8/class_music_abstract_download_request.html#a9a2f5590045788ebbd4447e15630098d">MusicAbstractDownloadRequest::m_file</a></div><div class="ttdeci">QFile * m_file</div><div class="ttdef"><b>Definition:</b> <a href="../../db/df2/musicabstractdownloadrequest_8h_source.html#l00073">musicabstractdownloadrequest.h:73</a></div></div>
 <div class="ttc" id="class_music_song_meta_html_a9a9dc6e35a15738a2dfaf9a5ff829805"><div class="ttname"><a href="../../d9/d9a/class_music_song_meta.html#a9a9dc6e35a15738a2dfaf9a5ff829805">MusicSongMeta::read</a></div><div class="ttdeci">bool read(const QString &amp;url)</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/db1/musicsongmeta_8cpp_source.html#l00034">musicsongmeta.cpp:34</a></div></div>
@@ -217,13 +210,13 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="class_music_song_meta_html_a1af4d4517be3e4be05dfb02b4146cf8d"><div class="ttname"><a href="../../d9/d9a/class_music_song_meta.html#a1af4d4517be3e4be05dfb02b4146cf8d">MusicSongMeta::setArtist</a></div><div class="ttdeci">void setArtist(const QString &amp;artist) noexcept</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/db1/musicsongmeta_8cpp_source.html#l00148">musicsongmeta.cpp:148</a></div></div>
 <div class="ttc" id="class_music_download_meta_data_request_html_af556a53d891c0ca9fb77ef5441ea9373"><div class="ttname"><a href="../../d6/d1e/class_music_download_meta_data_request.html#af556a53d891c0ca9fb77ef5441ea9373">MusicDownloadMetaDataRequest::downloadFinished</a></div><div class="ttdeci">virtual void downloadFinished() overridefinal</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dd3/musicdownloadmetadatarequest_8cpp_source.html#l00037">musicdownloadmetadatarequest.cpp:37</a></div></div>
 <div class="ttc" id="musicdownloadqueryfactory_8h_html"><div class="ttname"><a href="../../d3/d73/musicdownloadqueryfactory_8h.html">musicdownloadqueryfactory.h</a></div></div>
-<div class="ttc" id="class_music_download_data_request_html_a3845d715314867b7da531eacedee7be6"><div class="ttname"><a href="../../df/d09/class_music_download_data_request.html#a3845d715314867b7da531eacedee7be6">MusicDownloadDataRequest::downloadFinished</a></div><div class="ttdeci">virtual void downloadFinished() override</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d66/musicdownloaddatarequest_8cpp_source.html#l00057">musicdownloaddatarequest.cpp:57</a></div></div>
+<div class="ttc" id="class_music_download_data_request_html_a3845d715314867b7da531eacedee7be6"><div class="ttname"><a href="../../df/d09/class_music_download_data_request.html#a3845d715314867b7da531eacedee7be6">MusicDownloadDataRequest::downloadFinished</a></div><div class="ttdeci">virtual void downloadFinished() override</div><div class="ttdef"><b>Definition:</b> <a href="../../de/d66/musicdownloaddatarequest_8cpp_source.html#l00058">musicdownloaddatarequest.cpp:58</a></div></div>
 <div class="ttc" id="musicsettingmanager_8h_html_aa4b1c2dd92254ebaec27b4f02b2fa404"><div class="ttname"><a href="../../dd/d2f/musicsettingmanager_8h.html#aa4b1c2dd92254ebaec27b4f02b2fa404">G_SETTING_PTR</a></div><div class="ttdeci">#define G_SETTING_PTR</div><div class="ttdef"><b>Definition:</b> <a href="../../dd/d2f/musicsettingmanager_8h_source.html#l00223">musicsettingmanager.h:223</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_network_html_a148c02f13ebcc4faf8872cf243ac0e92"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#a148c02f13ebcc4faf8872cf243ac0e92">TTKAbstractNetwork::downloadRawDataChanged</a></div><div class="ttdeci">void downloadRawDataChanged(const QByteArray &amp;bytes)</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:54 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:21 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

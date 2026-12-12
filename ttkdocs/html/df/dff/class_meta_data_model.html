@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -91,7 +91,8 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 Public Types</h2></td></tr>
 <tr class="memitem:a503a67178079347a4a382e18d54e7fe7"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7">DialogHint</a> { <a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7a6b738f6dd228d236cfabee52ef46c326">IsCoverEditable</a> = 0x1, 
 <a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ad29f876a181b54ba5a074035b0ccf44e">CompletePropertyList</a> = 0x2, 
-<a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ab4d0e012f076ddba7fd12ab7bff046aa">IsCueEditable</a> = 0x4
+<a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7ab4d0e012f076ddba7fd12ab7bff046aa">IsCueEditable</a> = 0x4, 
+<a class="el" href="../../df/dff/class_meta_data_model.html#a503a67178079347a4a382e18d54e7fe7a19eeddf5be805124ed92eada098a7609">IsLyricsEditable</a> = 0x08
  }</td></tr>
 <tr class="separator:a503a67178079347a4a382e18d54e7fe7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -99,8 +100,8 @@ Public Types</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7b6be00cf0ba511f5641915d6fc6c332"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a7b6be00cf0ba511f5641915d6fc6c332">MetaDataModel</a> (bool readOnly, DialogHints hints=DialogHints())</td></tr>
 <tr class="separator:a7b6be00cf0ba511f5641915d6fc6c332"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1b16b7606fd3e0a5dc0a5106a595564a"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a1b16b7606fd3e0a5dc0a5106a595564a">~MetaDataModel</a> ()=default</td></tr>
-<tr class="separator:a1b16b7606fd3e0a5dc0a5106a595564a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad11428a68d14305ce1a13e4bcfef818a"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#ad11428a68d14305ce1a13e4bcfef818a">~MetaDataModel</a> ()</td></tr>
+<tr class="separator:ad11428a68d14305ce1a13e4bcfef818a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a48a5b41fa0517a90b2ab9d8c5f5d1866"><td class="memItemLeft" align="right" valign="top">virtual QList&lt; <a class="el" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a48a5b41fa0517a90b2ab9d8c5f5d1866">extraProperties</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> </td></tr>
 <tr class="separator:a48a5b41fa0517a90b2ab9d8c5f5d1866"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a244fc9ceb4db1d46c62869a5b6d8fd06"><td class="memItemLeft" align="right" valign="top">virtual QList&lt; <a class="el" href="../../dd/d7d/class_meta_data_item.html">MetaDataItem</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a244fc9ceb4db1d46c62869a5b6d8fd06">descriptions</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> </td></tr>
@@ -123,6 +124,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a7b30703837bab805e36b1b5d569ee3f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a60a30d7726e702e9bc4d5013467f399a"><td class="memItemLeft" align="right" valign="top">virtual QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a60a30d7726e702e9bc4d5013467f399a">lyrics</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> </td></tr>
 <tr class="separator:a60a30d7726e702e9bc4d5013467f399a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54bb6d1c9e58fbbcfefe2286010168ab"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a54bb6d1c9e58fbbcfefe2286010168ab">setLyrics</a> (<a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> QString &amp;content)</td></tr>
+<tr class="separator:a54bb6d1c9e58fbbcfefe2286010168ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86fc7339ffcffa057557a17a2e282f92"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a86fc7339ffcffa057557a17a2e282f92">removeLyrics</a> ()</td></tr>
+<tr class="separator:a86fc7339ffcffa057557a17a2e282f92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3d95054b84c80dd8e9df7b8f28b89b34"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a3d95054b84c80dd8e9df7b8f28b89b34">isReadOnly</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> </td></tr>
 <tr class="separator:a3d95054b84c80dd8e9df7b8f28b89b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae6136035e71badb8e25a09d7c4b972c9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> DialogHints &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#ae6136035e71badb8e25a09d7c4b972c9">dialogHints</a> () <a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> </td></tr>
@@ -137,16 +142,14 @@ Protected Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a0b62d20419e454a34e428d8dfae519cc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a0b62d20419e454a34e428d8dfae519cc">m_readOnly</a></td></tr>
-<tr class="separator:a0b62d20419e454a34e428d8dfae519cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1c684eaf693a00f87d79cc85961256fb"><td class="memItemLeft" align="right" valign="top">DialogHints&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#a1c684eaf693a00f87d79cc85961256fb">m_dialogHints</a></td></tr>
-<tr class="separator:a1c684eaf693a00f87d79cc85961256fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace8454a3fcae732f9f3f8d0fb200c0fa"><td class="memItemLeft" align="right" valign="top">MetaDataModelPrivate *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dff/class_meta_data_model.html#ace8454a3fcae732f9f3f8d0fb200c0fa">d</a></td></tr>
+<tr class="separator:ace8454a3fcae732f9f3f8d0fb200c0fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The <a class="el" href="../../df/dff/class_meta_data_model.html" title="The MetaDataModel is the base interface class of metadata access. ">MetaDataModel</a> is the base interface class of metadata access. </p>
 <dl class="section author"><dt>Author</dt><dd>Ilya Kotov <a href="#" onclick="location.href='mai'+'lto:'+'for'+'ko'+'tov'+'02'+'@ya'+'.r'+'u'; return false;">forko<span style="display: none;">.nosp@m.</span>tov0<span style="display: none;">.nosp@m.</span>2@ya.<span style="display: none;">.nosp@m.</span>ru</a> </dd></dl>
 
-<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00078">78</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
+<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00088">88</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
 </div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a class="anchor" id="a503a67178079347a4a382e18d54e7fe7"></a>
 <div class="memitem">
@@ -168,9 +171,12 @@ Private Attributes</h2></td></tr>
 <tr><td class="fieldname"><a class="anchor" id="a503a67178079347a4a382e18d54e7fe7ab4d0e012f076ddba7fd12ab7bff046aa"></a>IsCueEditable&#160;</td><td class="fielddoc">
 <p>Enable CUE editor. </p>
 </td></tr>
+<tr><td class="fieldname"><a class="anchor" id="a503a67178079347a4a382e18d54e7fe7a19eeddf5be805124ed92eada098a7609"></a>IsLyricsEditable&#160;</td><td class="fielddoc">
+<p>Enable Lyrics editor. </p>
+</td></tr>
 </table>
 
-<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00084">84</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
+<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00094">94</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
 
 </div>
 </div>
@@ -216,7 +222,7 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a class="anchor" id="a1b16b7606fd3e0a5dc0a5106a595564a"></a>
+<a class="anchor" id="ad11428a68d14305ce1a13e4bcfef818a"></a>
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
@@ -232,7 +238,7 @@ Private Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">default</span></span>  </td>
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -419,7 +425,7 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Returns song lyrics. Default returns empty string. </p>
+<p>Returns song lyrics. Default implementation returns empty string. </p>
 
 <p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00350">MusicSongMeta::readInformation()</a>.</p>
 
@@ -447,7 +453,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Removes cover. Subclass should reimplement this function. Default implementation does nothing. </p>
 
-<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00480">MusicSongMeta::saveInformation()</a>.</p>
+<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00478">MusicSongMeta::saveInformation()</a>.</p>
 
 </div>
 </div>
@@ -472,6 +478,30 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Removes CUE file or tag. Default implementation does nothing. </p>
+
+</div>
+</div>
+<a class="anchor" id="a86fc7339ffcffa057557a17a2e282f92"></a>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void MetaDataModel::removeLyrics </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Removes lyrics. Subclass should reimplement this function. Default implementation does nothing. </p>
 
 </div>
 </div>
@@ -503,7 +533,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00480">MusicSongMeta::saveInformation()</a>.</p>
+<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00478">MusicSongMeta::saveInformation()</a>.</p>
 
 </div>
 </div>
@@ -554,6 +584,36 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Changes details dialog hints to <b>hints</b> </p>
+
+</div>
+</div>
+<a class="anchor" id="a54bb6d1c9e58fbbcfefe2286010168ab"></a>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void MetaDataModel::setLyrics </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> QString &amp;&#160;</td>
+          <td class="paramname"><em>content</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Sets lyrics. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">content</td><td>Lyrics. Subclass should reimplement this function. Default implementation does nothing. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -609,12 +669,12 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a list of available tags. Subclass should reimplement this function. Default implementation returns empty array. </p>
 
-<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00480">MusicSongMeta::saveInformation()</a>.</p>
+<p>Referenced by <a class="el" href="../../d7/db1/musicsongmeta_8cpp_source.html#l00478">MusicSongMeta::saveInformation()</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a class="anchor" id="a1c684eaf693a00f87d79cc85961256fb"></a>
+<a class="anchor" id="ace8454a3fcae732f9f3f8d0fb200c0fa"></a>
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
@@ -622,7 +682,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">DialogHints MetaDataModel::m_dialogHints</td>
+          <td class="memname">MetaDataModelPrivate* MetaDataModel::d</td>
         </tr>
       </table>
   </td>
@@ -632,29 +692,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00176">176</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="a0b62d20419e454a34e428d8dfae519cc"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool MetaDataModel::m_readOnly</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00175">175</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
+<p>Definition at line <a class="el" href="../../d3/db0/metadatamodel_8h_source.html#l00197">197</a> of file <a class="el" href="../../d3/db0/metadatamodel_8h_source.html">metadatamodel.h</a>.</p>
 
 </div>
 </div>
@@ -664,7 +702,7 @@ Private Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:57 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:26 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

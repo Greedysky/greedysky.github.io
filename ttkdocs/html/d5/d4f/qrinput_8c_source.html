@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -128,32 +128,32 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;</div>
 <div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <span class="keywordflow">if</span>(<a class="code" href="../../d5/d4f/qrinput_8c.html#a5b852c04d7473def993cfa2a85dc9155">QRinput_check</a>(mode, size, data)) {</div>
 <div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        errno = EINVAL;</div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    }</div>
 <div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;</div>
 <div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    entry = (<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a>));</div>
-<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordflow">if</span>(entry == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    <span class="keywordflow">if</span>(entry == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;</div>
 <div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a> = <a class="code" href="../../d2/db7/ioapi_8h.html#a7e43d41c2fe013a373b540cba02505cf">mode</a>;</div>
 <div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a> = <a class="code" href="../../d2/db7/ioapi_8h.html#a014d89bd76f74ef3a29c8f04b473eb76">size</a>;</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> = NULL;</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordflow">if</span>(size &gt; 0) {</div>
 <div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)<a class="code" href="../../d2/db7/ioapi_8h.html#a014d89bd76f74ef3a29c8f04b473eb76">size</a>);</div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <span class="keywordflow">if</span>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> == NULL) {</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;        <span class="keywordflow">if</span>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;            <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(entry);</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;            <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        }</div>
 <div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;        memcpy(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>, data, (<span class="keywordtype">size_t</span>)size);</div>
 <div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    }</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ac5218ca09695bf13a42f7f18e9bf1d33">bstream</a> = NULL;</div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = NULL;</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ac5218ca09695bf13a42f7f18e9bf1d33">bstream</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;</div>
 <div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;    <span class="keywordflow">return</span> entry;</div>
 <div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;}</div>
 <div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;</div>
 <div class="line"><a name="l00075"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#aa8d7538f2d18df91c1dc3aad0f8e9245">   75</a></span>&#160;<span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#aa8d7538f2d18df91c1dc3aad0f8e9245">QRinput_List_freeEntry</a>(<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry)</div>
 <div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;{</div>
-<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <span class="keywordflow">if</span>(entry != NULL) {</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <span class="keywordflow">if</span>(entry != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>);</div>
 <div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ac5218ca09695bf13a42f7f18e9bf1d33">bstream</a>);</div>
 <div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(entry);</div>
@@ -165,18 +165,18 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *n;</div>
 <div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;</div>
 <div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    n = (<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a>));</div>
-<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordflow">if</span>(n == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    <span class="keywordflow">if</span>(n == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;</div>
 <div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a> = entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a>;</div>
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a> = entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a>;</div>
 <div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a>);</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <span class="keywordflow">if</span>(n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> == NULL) {</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    <span class="keywordflow">if</span>(n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(n);</div>
-<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    }</div>
 <div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    memcpy(n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>, (<span class="keywordtype">size_t</span>)entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a>);</div>
-<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ac5218ca09695bf13a42f7f18e9bf1d33">bstream</a> = NULL;</div>
-<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = NULL;</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ac5218ca09695bf13a42f7f18e9bf1d33">bstream</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    n-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;</div>
 <div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;    <span class="keywordflow">return</span> n;</div>
 <div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;}</div>
@@ -196,14 +196,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;</div>
 <div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;    <span class="keywordflow">if</span>(version &lt; 0 || version &gt; <a class="code" href="../../d3/dbf/qrencode_8h.html#ad9e0fe046aaa6dc0ef84e7982dc3693d">QRSPEC_VERSION_MAX</a> || level &lt; 0 || level &gt; <a class="code" href="../../d3/dbf/qrencode_8h.html#a35d70229ba985c61bbdab27b0f65740eaa1de39c2d4d36f713710b23c21990b0f">QR_ECLEVEL_H</a>) {</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;        errno = EINVAL;</div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;    }</div>
 <div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;</div>
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;    input = (<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a>));</div>
-<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;    <span class="keywordflow">if</span>(input == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;    <span class="keywordflow">if</span>(input == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;</div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a> = NULL;</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = NULL;</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a> = version;</div>
 <div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a7fe3d6d3b406da8f59726fbc2349ba35">level</a> = level;</div>
 <div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a> = 0;</div>
@@ -220,7 +220,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    <span class="keywordflow">if</span>((<a class="code" href="../../dc/dd4/mqrspec_8c.html#a2bfdaaeca169277f2855e9574df496ee">MQRspec_getECCLength</a>(version, level) == 0)) <span class="keywordflow">goto</span> INVALID;</div>
 <div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;</div>
 <div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160;    input = <a class="code" href="../../d5/d4f/qrinput_8c.html#afa4345b633ec19c2fbf8ec6a4358682b">QRinput_new2</a>(version, level);</div>
-<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;    <span class="keywordflow">if</span>(input == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00144"></a><span class="lineno">  144</span>&#160;    <span class="keywordflow">if</span>(input == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00145"></a><span class="lineno">  145</span>&#160;</div>
 <div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;    input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a> = 1;</div>
 <div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160;</div>
@@ -228,7 +228,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;</div>
 <div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;INVALID:</div>
 <div class="line"><a name="l00151"></a><span class="lineno">  151</span>&#160;    errno = EINVAL;</div>
-<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00152"></a><span class="lineno">  152</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00153"></a><span class="lineno">  153</span>&#160;}</div>
 <div class="line"><a name="l00154"></a><span class="lineno">  154</span>&#160;</div>
 <div class="line"><a name="l00155"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#a35050445687bd7e9c74dd2bb18146e51">  155</a></span>&#160;<span class="keywordtype">int</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#a35050445687bd7e9c74dd2bb18146e51">QRinput_getVersion</a>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *input)</div>
@@ -287,14 +287,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00208"></a><span class="lineno">  208</span>&#160;</div>
 <div class="line"><a name="l00209"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#a6193b49ebfeba2147b67f570328bf7d7">  209</a></span>&#160;<span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#a6193b49ebfeba2147b67f570328bf7d7">QRinput_appendEntry</a>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *input, <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry)</div>
 <div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;{</div>
-<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    <span class="keywordflow">if</span>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> == NULL) {</div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    <span class="keywordflow">if</span>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160;        input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a> = entry;</div>
 <div class="line"><a name="l00213"></a><span class="lineno">  213</span>&#160;        input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = entry;</div>
 <div class="line"><a name="l00214"></a><span class="lineno">  214</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00215"></a><span class="lineno">  215</span>&#160;        input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a>-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = entry;</div>
 <div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;        input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = entry;</div>
 <div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;    }</div>
-<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = NULL;</div>
+<div class="line"><a name="l00218"></a><span class="lineno">  218</span>&#160;    entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00219"></a><span class="lineno">  219</span>&#160;}</div>
 <div class="line"><a name="l00220"></a><span class="lineno">  220</span>&#160;</div>
 <div class="line"><a name="l00221"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#a62f745c8ad2d489ca9d17f12b0c28663">  221</a></span>&#160;<span class="keywordtype">int</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#a62f745c8ad2d489ca9d17f12b0c28663">QRinput_append</a>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *input, <a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55db">QRencodeMode</a> <a class="code" href="../../d2/db7/ioapi_8h.html#a7e43d41c2fe013a373b540cba02505cf">mode</a>, <span class="keywordtype">int</span> <a class="code" href="../../d2/db7/ioapi_8h.html#a014d89bd76f74ef3a29c8f04b473eb76">size</a>, <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *data)</div>
@@ -302,7 +302,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00223"></a><span class="lineno">  223</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry;</div>
 <div class="line"><a name="l00224"></a><span class="lineno">  224</span>&#160;</div>
 <div class="line"><a name="l00225"></a><span class="lineno">  225</span>&#160;    entry = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(mode, size, data);</div>
-<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <span class="keywordflow">if</span>(entry == NULL) {</div>
+<div class="line"><a name="l00226"></a><span class="lineno">  226</span>&#160;    <span class="keywordflow">if</span>(entry == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00227"></a><span class="lineno">  227</span>&#160;        <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l00228"></a><span class="lineno">  228</span>&#160;    }</div>
 <div class="line"><a name="l00229"></a><span class="lineno">  229</span>&#160;</div>
@@ -329,7 +329,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00261"></a><span class="lineno">  261</span>&#160;    buf[1] = (<span class="keywordtype">unsigned</span> char)number;</div>
 <div class="line"><a name="l00262"></a><span class="lineno">  262</span>&#160;    buf[2] = parity;</div>
 <div class="line"><a name="l00263"></a><span class="lineno">  263</span>&#160;    entry = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(<a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dba43d08a5e6ca772cf62b325b2f9014d84">QR_MODE_STRUCTURE</a>, 3, buf);</div>
-<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    <span class="keywordflow">if</span>(entry == NULL) {</div>
+<div class="line"><a name="l00264"></a><span class="lineno">  264</span>&#160;    <span class="keywordflow">if</span>(entry == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00265"></a><span class="lineno">  265</span>&#160;        <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    }</div>
 <div class="line"><a name="l00267"></a><span class="lineno">  267</span>&#160;</div>
@@ -361,9 +361,9 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00293"></a><span class="lineno">  293</span>&#160;{</div>
 <div class="line"><a name="l00294"></a><span class="lineno">  294</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *list, *next;</div>
 <div class="line"><a name="l00295"></a><span class="lineno">  295</span>&#160;</div>
-<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    <span class="keywordflow">if</span>(input != NULL) {</div>
+<div class="line"><a name="l00296"></a><span class="lineno">  296</span>&#160;    <span class="keywordflow">if</span>(input != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00297"></a><span class="lineno">  297</span>&#160;        list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;        <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l00298"></a><span class="lineno">  298</span>&#160;        <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00299"></a><span class="lineno">  299</span>&#160;            next = list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a>;</div>
 <div class="line"><a name="l00300"></a><span class="lineno">  300</span>&#160;            <a class="code" href="../../d5/d4f/qrinput_8c.html#aa8d7538f2d18df91c1dc3aad0f8e9245">QRinput_List_freeEntry</a>(list);</div>
 <div class="line"><a name="l00301"></a><span class="lineno">  301</span>&#160;            list = next;</div>
@@ -379,7 +379,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    <span class="keywordtype">int</span> i;</div>
 <div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;</div>
 <div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;    list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;        <span class="keywordflow">if</span>(list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a> != <a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dba43d08a5e6ca772cf62b325b2f9014d84">QR_MODE_STRUCTURE</a>) {</div>
 <div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;            <span class="keywordflow">for</span>(i = list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a>-1; i &gt;= 0; i--) {</div>
 <div class="line"><a name="l00317"></a><span class="lineno">  317</span>&#160;                parity ^= list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>[i];</div>
@@ -401,14 +401,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00333"></a><span class="lineno">  333</span>&#160;    } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l00334"></a><span class="lineno">  334</span>&#160;        n = <a class="code" href="../../d5/d4f/qrinput_8c.html#afa4345b633ec19c2fbf8ec6a4358682b">QRinput_new2</a>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a>, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a7fe3d6d3b406da8f59726fbc2349ba35">level</a>);</div>
 <div class="line"><a name="l00335"></a><span class="lineno">  335</span>&#160;    }</div>
-<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <span class="keywordflow">if</span>(n == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00336"></a><span class="lineno">  336</span>&#160;    <span class="keywordflow">if</span>(n == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00337"></a><span class="lineno">  337</span>&#160;</div>
 <div class="line"><a name="l00338"></a><span class="lineno">  338</span>&#160;    list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l00339"></a><span class="lineno">  339</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00340"></a><span class="lineno">  340</span>&#160;        e = <a class="code" href="../../d5/d4f/qrinput_8c.html#abd99da58643c272f8ec2d0cdfd297eb7">QRinput_List_dup</a>(list);</div>
-<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;        <span class="keywordflow">if</span>(e == NULL) {</div>
+<div class="line"><a name="l00341"></a><span class="lineno">  341</span>&#160;        <span class="keywordflow">if</span>(e == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00342"></a><span class="lineno">  342</span>&#160;            <a class="code" href="../../d5/d4f/qrinput_8c.html#a49404b1ca0e1d58a2d8ae18544606252">QRinput_free</a>(n);</div>
-<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;            <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00343"></a><span class="lineno">  343</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00344"></a><span class="lineno">  344</span>&#160;        }</div>
 <div class="line"><a name="l00345"></a><span class="lineno">  345</span>&#160;        <a class="code" href="../../d5/d4f/qrinput_8c.html#a6193b49ebfeba2147b67f570328bf7d7">QRinput_appendEntry</a>(n, e);</div>
 <div class="line"><a name="l00346"></a><span class="lineno">  346</span>&#160;        list = list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a>;</div>
@@ -887,7 +887,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00918"></a><span class="lineno">  918</span>&#160;    <span class="keywordtype">int</span> bits = 0;</div>
 <div class="line"><a name="l00919"></a><span class="lineno">  919</span>&#160;</div>
 <div class="line"><a name="l00920"></a><span class="lineno">  920</span>&#160;    list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l00921"></a><span class="lineno">  921</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l00922"></a><span class="lineno">  922</span>&#160;        bits += <a class="code" href="../../d5/d4f/qrinput_8c.html#a464c573151c9cfbae4f7fc8faac5c8be">QRinput_estimateBitStreamSizeOfEntry</a>(list, version, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a>);</div>
 <div class="line"><a name="l00923"></a><span class="lineno">  923</span>&#160;        list = list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a>;</div>
 <div class="line"><a name="l00924"></a><span class="lineno">  924</span>&#160;    }</div>
@@ -962,7 +962,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01011"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#aa3f224a630b8157fd55f3fc859eabd93"> 1011</a></span>&#160;<span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#aa3f224a630b8157fd55f3fc859eabd93">QRinput_encodeBitStream</a>(<a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry, <a class="code" href="../../dc/d39/struct_bit_stream.html">BitStream</a> *bstream, <span class="keywordtype">int</span> version, <span class="keywordtype">int</span> mqr)</div>
 <div class="line"><a name="l01012"></a><span class="lineno"> 1012</span>&#160;{</div>
 <div class="line"><a name="l01013"></a><span class="lineno"> 1013</span>&#160;    <span class="keywordtype">int</span> words, ret;</div>
-<div class="line"><a name="l01014"></a><span class="lineno"> 1014</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *st1 = NULL, *st2 = NULL;</div>
+<div class="line"><a name="l01014"></a><span class="lineno"> 1014</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *st1 = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>, *st2 = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01015"></a><span class="lineno"> 1015</span>&#160;    <span class="keywordtype">int</span> prevsize;</div>
 <div class="line"><a name="l01016"></a><span class="lineno"> 1016</span>&#160;</div>
 <div class="line"><a name="l01017"></a><span class="lineno"> 1017</span>&#160;    prevsize = (<a class="code" href="../../d2/db7/ioapi_8h.html#a787fa3cf048117ba7123753c1e74fcd6">int</a>)<a class="code" href="../../d6/dc1/bitstream_8h.html#afabb4006039d4bb6e35edbcc7bfc4f2a">BitStream_size</a>(bstream);</div>
@@ -974,9 +974,9 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01023"></a><span class="lineno"> 1023</span>&#160;    }</div>
 <div class="line"><a name="l01024"></a><span class="lineno"> 1024</span>&#160;    <span class="keywordflow">if</span>(words != 0 &amp;&amp; entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a> &gt; words) {</div>
 <div class="line"><a name="l01025"></a><span class="lineno"> 1025</span>&#160;        st1 = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a>, words, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>);</div>
-<div class="line"><a name="l01026"></a><span class="lineno"> 1026</span>&#160;        <span class="keywordflow">if</span>(st1 == NULL) <span class="keywordflow">goto</span> ABORT;</div>
+<div class="line"><a name="l01026"></a><span class="lineno"> 1026</span>&#160;        <span class="keywordflow">if</span>(st1 == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">goto</span> ABORT;</div>
 <div class="line"><a name="l01027"></a><span class="lineno"> 1027</span>&#160;        st2 = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a>, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a> - words, &amp;entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>[words]);</div>
-<div class="line"><a name="l01028"></a><span class="lineno"> 1028</span>&#160;        <span class="keywordflow">if</span>(st2 == NULL) <span class="keywordflow">goto</span> ABORT;</div>
+<div class="line"><a name="l01028"></a><span class="lineno"> 1028</span>&#160;        <span class="keywordflow">if</span>(st2 == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">goto</span> ABORT;</div>
 <div class="line"><a name="l01029"></a><span class="lineno"> 1029</span>&#160;</div>
 <div class="line"><a name="l01030"></a><span class="lineno"> 1030</span>&#160;        ret = <a class="code" href="../../d5/d4f/qrinput_8c.html#aa3f224a630b8157fd55f3fc859eabd93">QRinput_encodeBitStream</a>(st1, bstream, version, mqr);</div>
 <div class="line"><a name="l01031"></a><span class="lineno"> 1031</span>&#160;        <span class="keywordflow">if</span>(ret &lt; 0) <span class="keywordflow">goto</span> ABORT;</div>
@@ -1028,7 +1028,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01085"></a><span class="lineno"> 1085</span>&#160;    <span class="keywordtype">int</span> bits, total = 0;</div>
 <div class="line"><a name="l01086"></a><span class="lineno"> 1086</span>&#160;</div>
 <div class="line"><a name="l01087"></a><span class="lineno"> 1087</span>&#160;    list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l01088"></a><span class="lineno"> 1088</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l01088"></a><span class="lineno"> 1088</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01089"></a><span class="lineno"> 1089</span>&#160;        bits = <a class="code" href="../../d5/d4f/qrinput_8c.html#aa3f224a630b8157fd55f3fc859eabd93">QRinput_encodeBitStream</a>(list, bstream, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a>, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a>);</div>
 <div class="line"><a name="l01090"></a><span class="lineno"> 1090</span>&#160;        <span class="keywordflow">if</span>(bits &lt; 0) <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01091"></a><span class="lineno"> 1091</span>&#160;        total += bits;</div>
@@ -1155,14 +1155,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01244"></a><span class="lineno"> 1244</span>&#160;</div>
 <div class="line"><a name="l01245"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#a498a84d5253edd594b2c47e14e0b06cf"> 1245</a></span>&#160;<span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#a498a84d5253edd594b2c47e14e0b06cf">QRinput_insertFNC1Header</a>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *input)</div>
 <div class="line"><a name="l01246"></a><span class="lineno"> 1246</span>&#160;{</div>
-<div class="line"><a name="l01247"></a><span class="lineno"> 1247</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry = NULL;</div>
+<div class="line"><a name="l01247"></a><span class="lineno"> 1247</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *entry = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01248"></a><span class="lineno"> 1248</span>&#160;</div>
 <div class="line"><a name="l01249"></a><span class="lineno"> 1249</span>&#160;    <span class="keywordflow">if</span>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a20a0cfbc9a92db94643981c9d0228abb">fnc1</a> == 1) {</div>
-<div class="line"><a name="l01250"></a><span class="lineno"> 1250</span>&#160;        entry = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(<a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dba6f25e3e1eb7224d8bfce01163cdd3e3c">QR_MODE_FNC1FIRST</a>, 0, NULL);</div>
+<div class="line"><a name="l01250"></a><span class="lineno"> 1250</span>&#160;        entry = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(<a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dba6f25e3e1eb7224d8bfce01163cdd3e3c">QR_MODE_FNC1FIRST</a>, 0, <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>);</div>
 <div class="line"><a name="l01251"></a><span class="lineno"> 1251</span>&#160;    } <span class="keywordflow">else</span> <span class="keywordflow">if</span>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a20a0cfbc9a92db94643981c9d0228abb">fnc1</a> == 2) {</div>
 <div class="line"><a name="l01252"></a><span class="lineno"> 1252</span>&#160;        entry = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(<a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dbaa9d3f684338689fe0855e21203b97afb">QR_MODE_FNC1SECOND</a>, 1, &amp;(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#aaa9a01082553cade177986ad7ffee5a1">appid</a>));</div>
 <div class="line"><a name="l01253"></a><span class="lineno"> 1253</span>&#160;    }</div>
-<div class="line"><a name="l01254"></a><span class="lineno"> 1254</span>&#160;    <span class="keywordflow">if</span>(entry == NULL) {</div>
+<div class="line"><a name="l01254"></a><span class="lineno"> 1254</span>&#160;    <span class="keywordflow">if</span>(entry == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01255"></a><span class="lineno"> 1255</span>&#160;        <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01256"></a><span class="lineno"> 1256</span>&#160;    }</div>
 <div class="line"><a name="l01257"></a><span class="lineno"> 1257</span>&#160;</div>
@@ -1221,14 +1221,14 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01328"></a><span class="lineno"> 1328</span>&#160;    <span class="keywordtype">int</span> ret;</div>
 <div class="line"><a name="l01329"></a><span class="lineno"> 1329</span>&#160;</div>
 <div class="line"><a name="l01330"></a><span class="lineno"> 1330</span>&#160;    bstream = <a class="code" href="../../dd/dff/bitstream_8c.html#ad485284fa1d00d9376d75e39fe477fad">BitStream_new</a>();</div>
-<div class="line"><a name="l01331"></a><span class="lineno"> 1331</span>&#160;    <span class="keywordflow">if</span>(bstream == NULL) {</div>
-<div class="line"><a name="l01332"></a><span class="lineno"> 1332</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01331"></a><span class="lineno"> 1331</span>&#160;    <span class="keywordflow">if</span>(bstream == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
+<div class="line"><a name="l01332"></a><span class="lineno"> 1332</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01333"></a><span class="lineno"> 1333</span>&#160;    }</div>
 <div class="line"><a name="l01334"></a><span class="lineno"> 1334</span>&#160;</div>
 <div class="line"><a name="l01335"></a><span class="lineno"> 1335</span>&#160;    ret = <a class="code" href="../../d5/d4f/qrinput_8c.html#a0a585cfb4cec57ca9c77afdbb43c4014">QRinput_getBitStream</a>(input, bstream);</div>
 <div class="line"><a name="l01336"></a><span class="lineno"> 1336</span>&#160;    <span class="keywordflow">if</span>(ret &lt; 0) {</div>
 <div class="line"><a name="l01337"></a><span class="lineno"> 1337</span>&#160;        <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
-<div class="line"><a name="l01338"></a><span class="lineno"> 1338</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01338"></a><span class="lineno"> 1338</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01339"></a><span class="lineno"> 1339</span>&#160;    }</div>
 <div class="line"><a name="l01340"></a><span class="lineno"> 1340</span>&#160;    array = <a class="code" href="../../dd/dff/bitstream_8c.html#afb945acb0eb23cec5a73845cefd9bb15">BitStream_toByte</a>(bstream);</div>
 <div class="line"><a name="l01341"></a><span class="lineno"> 1341</span>&#160;    <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
@@ -1245,17 +1245,17 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01352"></a><span class="lineno"> 1352</span>&#160;    <a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html">QRinput_InputList</a> *entry;</div>
 <div class="line"><a name="l01353"></a><span class="lineno"> 1353</span>&#160;</div>
 <div class="line"><a name="l01354"></a><span class="lineno"> 1354</span>&#160;    entry = (<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html">QRinput_InputList</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html">QRinput_InputList</a>));</div>
-<div class="line"><a name="l01355"></a><span class="lineno"> 1355</span>&#160;    <span class="keywordflow">if</span>(entry == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01355"></a><span class="lineno"> 1355</span>&#160;    <span class="keywordflow">if</span>(entry == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01356"></a><span class="lineno"> 1356</span>&#160;</div>
 <div class="line"><a name="l01357"></a><span class="lineno"> 1357</span>&#160;    entry-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#ae8c7eebe23d1033e193195f6dea36d97">input</a> = input;</div>
-<div class="line"><a name="l01358"></a><span class="lineno"> 1358</span>&#160;    entry-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#a46c3a7b29f71a09746191d8afb8e20fd">next</a> = NULL;</div>
+<div class="line"><a name="l01358"></a><span class="lineno"> 1358</span>&#160;    entry-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#a46c3a7b29f71a09746191d8afb8e20fd">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01359"></a><span class="lineno"> 1359</span>&#160;</div>
 <div class="line"><a name="l01360"></a><span class="lineno"> 1360</span>&#160;    <span class="keywordflow">return</span> entry;</div>
 <div class="line"><a name="l01361"></a><span class="lineno"> 1361</span>&#160;}</div>
 <div class="line"><a name="l01362"></a><span class="lineno"> 1362</span>&#160;</div>
 <div class="line"><a name="l01363"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#ab9537cd64c5b0b647082a40d2c551950"> 1363</a></span>&#160;<span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#ab9537cd64c5b0b647082a40d2c551950">QRinput_InputList_freeEntry</a>(<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html">QRinput_InputList</a> *entry)</div>
 <div class="line"><a name="l01364"></a><span class="lineno"> 1364</span>&#160;{</div>
-<div class="line"><a name="l01365"></a><span class="lineno"> 1365</span>&#160;    <span class="keywordflow">if</span>(entry != NULL) {</div>
+<div class="line"><a name="l01365"></a><span class="lineno"> 1365</span>&#160;    <span class="keywordflow">if</span>(entry != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01366"></a><span class="lineno"> 1366</span>&#160;        <a class="code" href="../../d5/d4f/qrinput_8c.html#a49404b1ca0e1d58a2d8ae18544606252">QRinput_free</a>(entry-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#ae8c7eebe23d1033e193195f6dea36d97">input</a>);</div>
 <div class="line"><a name="l01367"></a><span class="lineno"> 1367</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(entry);</div>
 <div class="line"><a name="l01368"></a><span class="lineno"> 1368</span>&#160;    }</div>
@@ -1266,12 +1266,12 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01373"></a><span class="lineno"> 1373</span>&#160;    <a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *s;</div>
 <div class="line"><a name="l01374"></a><span class="lineno"> 1374</span>&#160;</div>
 <div class="line"><a name="l01375"></a><span class="lineno"> 1375</span>&#160;    s = (<a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(<span class="keyword">sizeof</span>(<a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a>));</div>
-<div class="line"><a name="l01376"></a><span class="lineno"> 1376</span>&#160;    <span class="keywordflow">if</span>(s == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01376"></a><span class="lineno"> 1376</span>&#160;    <span class="keywordflow">if</span>(s == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01377"></a><span class="lineno"> 1377</span>&#160;</div>
 <div class="line"><a name="l01378"></a><span class="lineno"> 1378</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#ae1b68ea889ffbcf415ed531f54bd189e">size</a> = 0;</div>
 <div class="line"><a name="l01379"></a><span class="lineno"> 1379</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a5877234dae241a78499e164b33fb4fcb">parity</a> = -1;</div>
-<div class="line"><a name="l01380"></a><span class="lineno"> 1380</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a> = NULL;</div>
-<div class="line"><a name="l01381"></a><span class="lineno"> 1381</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a38368e551a8aa90156aceae525c512bb">tail</a> = NULL;</div>
+<div class="line"><a name="l01380"></a><span class="lineno"> 1380</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l01381"></a><span class="lineno"> 1381</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a38368e551a8aa90156aceae525c512bb">tail</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01382"></a><span class="lineno"> 1382</span>&#160;</div>
 <div class="line"><a name="l01383"></a><span class="lineno"> 1383</span>&#160;    <span class="keywordflow">return</span> s;</div>
 <div class="line"><a name="l01384"></a><span class="lineno"> 1384</span>&#160;}</div>
@@ -1291,10 +1291,10 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01398"></a><span class="lineno"> 1398</span>&#160;    }</div>
 <div class="line"><a name="l01399"></a><span class="lineno"> 1399</span>&#160;</div>
 <div class="line"><a name="l01400"></a><span class="lineno"> 1400</span>&#160;    e = <a class="code" href="../../d5/d4f/qrinput_8c.html#ad4df66ee1dad6b5e88b9d22415004eff">QRinput_InputList_newEntry</a>(input);</div>
-<div class="line"><a name="l01401"></a><span class="lineno"> 1401</span>&#160;    <span class="keywordflow">if</span>(e == NULL) <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a name="l01401"></a><span class="lineno"> 1401</span>&#160;    <span class="keywordflow">if</span>(e == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01402"></a><span class="lineno"> 1402</span>&#160;</div>
 <div class="line"><a name="l01403"></a><span class="lineno"> 1403</span>&#160;    s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#ae1b68ea889ffbcf415ed531f54bd189e">size</a>++;</div>
-<div class="line"><a name="l01404"></a><span class="lineno"> 1404</span>&#160;    <span class="keywordflow">if</span>(s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a38368e551a8aa90156aceae525c512bb">tail</a> == NULL) {</div>
+<div class="line"><a name="l01404"></a><span class="lineno"> 1404</span>&#160;    <span class="keywordflow">if</span>(s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a38368e551a8aa90156aceae525c512bb">tail</a> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01405"></a><span class="lineno"> 1405</span>&#160;        s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a> = e;</div>
 <div class="line"><a name="l01406"></a><span class="lineno"> 1406</span>&#160;        s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a38368e551a8aa90156aceae525c512bb">tail</a> = e;</div>
 <div class="line"><a name="l01407"></a><span class="lineno"> 1407</span>&#160;    } <span class="keywordflow">else</span> {</div>
@@ -1309,9 +1309,9 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01416"></a><span class="lineno"> 1416</span>&#160;{</div>
 <div class="line"><a name="l01417"></a><span class="lineno"> 1417</span>&#160;    <a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html">QRinput_InputList</a> *list, *next;</div>
 <div class="line"><a name="l01418"></a><span class="lineno"> 1418</span>&#160;</div>
-<div class="line"><a name="l01419"></a><span class="lineno"> 1419</span>&#160;    <span class="keywordflow">if</span>(s != NULL) {</div>
+<div class="line"><a name="l01419"></a><span class="lineno"> 1419</span>&#160;    <span class="keywordflow">if</span>(s != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01420"></a><span class="lineno"> 1420</span>&#160;        list = s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a>;</div>
-<div class="line"><a name="l01421"></a><span class="lineno"> 1421</span>&#160;        <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l01421"></a><span class="lineno"> 1421</span>&#160;        <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01422"></a><span class="lineno"> 1422</span>&#160;            next = list-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#a46c3a7b29f71a09746191d8afb8e20fd">next</a>;</div>
 <div class="line"><a name="l01423"></a><span class="lineno"> 1423</span>&#160;            <a class="code" href="../../d5/d4f/qrinput_8c.html#ab9537cd64c5b0b647082a40d2c551950">QRinput_InputList_freeEntry</a>(list);</div>
 <div class="line"><a name="l01424"></a><span class="lineno"> 1424</span>&#160;            list = next;</div>
@@ -1326,7 +1326,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01433"></a><span class="lineno"> 1433</span>&#160;    <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> parity = 0;</div>
 <div class="line"><a name="l01434"></a><span class="lineno"> 1434</span>&#160;</div>
 <div class="line"><a name="l01435"></a><span class="lineno"> 1435</span>&#160;    list = s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a>;</div>
-<div class="line"><a name="l01436"></a><span class="lineno"> 1436</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l01436"></a><span class="lineno"> 1436</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01437"></a><span class="lineno"> 1437</span>&#160;        parity ^= <a class="code" href="../../d5/d4f/qrinput_8c.html#a9f56e54a1395bc76d7e3c924ab84cfec">QRinput_calcParity</a>(list-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#ae8c7eebe23d1033e193195f6dea36d97">input</a>);</div>
 <div class="line"><a name="l01438"></a><span class="lineno"> 1438</span>&#160;        list = list-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#a46c3a7b29f71a09746191d8afb8e20fd">next</a>;</div>
 <div class="line"><a name="l01439"></a><span class="lineno"> 1439</span>&#160;    }</div>
@@ -1341,7 +1341,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01448"></a><span class="lineno"> 1448</span>&#160;    <span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *data;</div>
 <div class="line"><a name="l01449"></a><span class="lineno"> 1449</span>&#160;</div>
 <div class="line"><a name="l01450"></a><span class="lineno"> 1450</span>&#160;    data = (<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> *)<a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>((<span class="keywordtype">size_t</span>)bytes);</div>
-<div class="line"><a name="l01451"></a><span class="lineno"> 1451</span>&#160;    <span class="keywordflow">if</span>(data == NULL) <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a name="l01451"></a><span class="lineno"> 1451</span>&#160;    <span class="keywordflow">if</span>(data == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01452"></a><span class="lineno"> 1452</span>&#160;</div>
 <div class="line"><a name="l01453"></a><span class="lineno"> 1453</span>&#160;    memcpy(data, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>, (<span class="keywordtype">size_t</span>)bytes);</div>
 <div class="line"><a name="l01454"></a><span class="lineno"> 1454</span>&#160;    <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a>);</div>
@@ -1357,7 +1357,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01464"></a><span class="lineno"> 1464</span>&#160;    <span class="keywordtype">int</span> ret;</div>
 <div class="line"><a name="l01465"></a><span class="lineno"> 1465</span>&#160;</div>
 <div class="line"><a name="l01466"></a><span class="lineno"> 1466</span>&#160;    e = <a class="code" href="../../d5/d4f/qrinput_8c.html#add9b9c7925f8abbf632c8e259b6c38b1">QRinput_List_newEntry</a>(entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a>, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a0e95d1f205d72e7f8ed60d0f3c612b7d">size</a> - bytes, entry-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#ab1b2193ef5cbbc3ebac66c403c1e0d86">data</a> + bytes);</div>
-<div class="line"><a name="l01467"></a><span class="lineno"> 1467</span>&#160;    <span class="keywordflow">if</span>(e == NULL) {</div>
+<div class="line"><a name="l01467"></a><span class="lineno"> 1467</span>&#160;    <span class="keywordflow">if</span>(e == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01468"></a><span class="lineno"> 1468</span>&#160;        <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01469"></a><span class="lineno"> 1469</span>&#160;    }</div>
 <div class="line"><a name="l01470"></a><span class="lineno"> 1470</span>&#160;</div>
@@ -1375,24 +1375,24 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01482"></a><span class="lineno"> 1482</span>&#160;</div>
 <div class="line"><a name="l01483"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#af086adb0e9cbb76a61eba71572288c3e"> 1483</a></span>&#160;<a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *<a class="code" href="../../d5/d4f/qrinput_8c.html#af086adb0e9cbb76a61eba71572288c3e">QRinput_splitQRinputToStruct</a>(<a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *input)</div>
 <div class="line"><a name="l01484"></a><span class="lineno"> 1484</span>&#160;{</div>
-<div class="line"><a name="l01485"></a><span class="lineno"> 1485</span>&#160;    <a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *p = NULL;</div>
-<div class="line"><a name="l01486"></a><span class="lineno"> 1486</span>&#160;    <a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *s = NULL;</div>
+<div class="line"><a name="l01485"></a><span class="lineno"> 1485</span>&#160;    <a class="code" href="../../d2/db7/struct___q_rinput.html">QRinput</a> *p = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l01486"></a><span class="lineno"> 1486</span>&#160;    <a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *s = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01487"></a><span class="lineno"> 1487</span>&#160;    <span class="keywordtype">int</span> bits, maxbits, nextbits, bytes, ret;</div>
 <div class="line"><a name="l01488"></a><span class="lineno"> 1488</span>&#160;    <a class="code" href="../../df/d7b/struct___q_rinput___list.html">QRinput_List</a> *list, *next, *prev;</div>
-<div class="line"><a name="l01489"></a><span class="lineno"> 1489</span>&#160;    <a class="code" href="../../dc/d39/struct_bit_stream.html">BitStream</a> *bstream = NULL;</div>
+<div class="line"><a name="l01489"></a><span class="lineno"> 1489</span>&#160;    <a class="code" href="../../dc/d39/struct_bit_stream.html">BitStream</a> *bstream = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01490"></a><span class="lineno"> 1490</span>&#160;</div>
 <div class="line"><a name="l01491"></a><span class="lineno"> 1491</span>&#160;    <span class="keywordflow">if</span>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a>) {</div>
 <div class="line"><a name="l01492"></a><span class="lineno"> 1492</span>&#160;        errno = EINVAL;</div>
-<div class="line"><a name="l01493"></a><span class="lineno"> 1493</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01493"></a><span class="lineno"> 1493</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01494"></a><span class="lineno"> 1494</span>&#160;    }</div>
 <div class="line"><a name="l01495"></a><span class="lineno"> 1495</span>&#160;</div>
 <div class="line"><a name="l01496"></a><span class="lineno"> 1496</span>&#160;    s = <a class="code" href="../../d5/d4f/qrinput_8c.html#a80d3a56ef46e66b580ef67d77cefa85c">QRinput_Struct_new</a>();</div>
-<div class="line"><a name="l01497"></a><span class="lineno"> 1497</span>&#160;    <span class="keywordflow">if</span>(s == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01497"></a><span class="lineno"> 1497</span>&#160;    <span class="keywordflow">if</span>(s == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01498"></a><span class="lineno"> 1498</span>&#160;</div>
 <div class="line"><a name="l01499"></a><span class="lineno"> 1499</span>&#160;    input = <a class="code" href="../../d5/d4f/qrinput_8c.html#a56e3451b2bcd3a08157f4532979fe19e">QRinput_dup</a>(input);</div>
-<div class="line"><a name="l01500"></a><span class="lineno"> 1500</span>&#160;    <span class="keywordflow">if</span>(input == NULL) {</div>
+<div class="line"><a name="l01500"></a><span class="lineno"> 1500</span>&#160;    <span class="keywordflow">if</span>(input == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01501"></a><span class="lineno"> 1501</span>&#160;        <a class="code" href="../../d5/d4f/qrinput_8c.html#ae0b2b92a9987bec0e3f6204684857bb7">QRinput_Struct_free</a>(s);</div>
-<div class="line"><a name="l01502"></a><span class="lineno"> 1502</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01502"></a><span class="lineno"> 1502</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01503"></a><span class="lineno"> 1503</span>&#160;    }</div>
 <div class="line"><a name="l01504"></a><span class="lineno"> 1504</span>&#160;</div>
 <div class="line"><a name="l01505"></a><span class="lineno"> 1505</span>&#160;    <a class="code" href="../../d5/d4f/qrinput_8c.html#a4dc1398316f9a790ab7b556b06f8c1f0">QRinput_Struct_setParity</a>(s, <a class="code" href="../../d5/d4f/qrinput_8c.html#a9f56e54a1395bc76d7e3c924ab84cfec">QRinput_calcParity</a>(input));</div>
@@ -1401,12 +1401,12 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01508"></a><span class="lineno"> 1508</span>&#160;    <span class="keywordflow">if</span>(maxbits &lt;= 0) <span class="keywordflow">goto</span> ABORT;</div>
 <div class="line"><a name="l01509"></a><span class="lineno"> 1509</span>&#160;</div>
 <div class="line"><a name="l01510"></a><span class="lineno"> 1510</span>&#160;    bstream = <a class="code" href="../../dd/dff/bitstream_8c.html#ad485284fa1d00d9376d75e39fe477fad">BitStream_new</a>();</div>
-<div class="line"><a name="l01511"></a><span class="lineno"> 1511</span>&#160;    <span class="keywordflow">if</span>(bstream == NULL) <span class="keywordflow">goto</span> ABORT;</div>
+<div class="line"><a name="l01511"></a><span class="lineno"> 1511</span>&#160;    <span class="keywordflow">if</span>(bstream == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">goto</span> ABORT;</div>
 <div class="line"><a name="l01512"></a><span class="lineno"> 1512</span>&#160;</div>
 <div class="line"><a name="l01513"></a><span class="lineno"> 1513</span>&#160;    bits = 0;</div>
 <div class="line"><a name="l01514"></a><span class="lineno"> 1514</span>&#160;    list = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a>;</div>
-<div class="line"><a name="l01515"></a><span class="lineno"> 1515</span>&#160;    prev = NULL;</div>
-<div class="line"><a name="l01516"></a><span class="lineno"> 1516</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l01515"></a><span class="lineno"> 1515</span>&#160;    prev = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
+<div class="line"><a name="l01516"></a><span class="lineno"> 1516</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01517"></a><span class="lineno"> 1517</span>&#160;        nextbits = <a class="code" href="../../d5/d4f/qrinput_8c.html#a464c573151c9cfbae4f7fc8faac5c8be">QRinput_estimateBitStreamSizeOfEntry</a>(list, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a>, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a27c768c625ce9c3a0a25efb7161d3ce3">mqr</a>);</div>
 <div class="line"><a name="l01518"></a><span class="lineno"> 1518</span>&#160;        <span class="keywordflow">if</span>(bits + nextbits &lt;= maxbits) {</div>
 <div class="line"><a name="l01519"></a><span class="lineno"> 1519</span>&#160;            <a class="code" href="../../d6/dc1/bitstream_8h.html#aafbb6507f34c384bea30c0dc1707aadf">BitStream_reset</a>(bstream);</div>
@@ -1418,7 +1418,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01525"></a><span class="lineno"> 1525</span>&#160;        } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01526"></a><span class="lineno"> 1526</span>&#160;            bytes = <a class="code" href="../../d5/d4f/qrinput_8c.html#a2d5d62f064ce13d127641ee01685be5d">QRinput_lengthOfCode</a>(list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a970bb9bf1b6fecea98c8cce84ad50743">mode</a>, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a>, maxbits - bits);</div>
 <div class="line"><a name="l01527"></a><span class="lineno"> 1527</span>&#160;            p = <a class="code" href="../../d5/d4f/qrinput_8c.html#afa4345b633ec19c2fbf8ec6a4358682b">QRinput_new2</a>(input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a4f6567d11fd6301d4efd0daa27481676">version</a>, input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a7fe3d6d3b406da8f59726fbc2349ba35">level</a>);</div>
-<div class="line"><a name="l01528"></a><span class="lineno"> 1528</span>&#160;            <span class="keywordflow">if</span>(p == NULL) <span class="keywordflow">goto</span> ABORT;</div>
+<div class="line"><a name="l01528"></a><span class="lineno"> 1528</span>&#160;            <span class="keywordflow">if</span>(p == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">goto</span> ABORT;</div>
 <div class="line"><a name="l01529"></a><span class="lineno"> 1529</span>&#160;            <span class="keywordflow">if</span>(bytes &gt; 0) {</div>
 <div class="line"><a name="l01530"></a><span class="lineno"> 1530</span>&#160;                <span class="comment">/* Splits this entry into 2 entries. */</span></div>
 <div class="line"><a name="l01531"></a><span class="lineno"> 1531</span>&#160;                ret = <a class="code" href="../../d5/d4f/qrinput_8c.html#a932936ed24205439a1b3174759c1c8e0">QRinput_splitEntry</a>(list, bytes);</div>
@@ -1428,7 +1428,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01535"></a><span class="lineno"> 1535</span>&#160;                }</div>
 <div class="line"><a name="l01536"></a><span class="lineno"> 1536</span>&#160;                <span class="comment">/* First half is the tail of the current input. */</span></div>
 <div class="line"><a name="l01537"></a><span class="lineno"> 1537</span>&#160;                next = list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a>;</div>
-<div class="line"><a name="l01538"></a><span class="lineno"> 1538</span>&#160;                list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = NULL;</div>
+<div class="line"><a name="l01538"></a><span class="lineno"> 1538</span>&#160;                list-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01539"></a><span class="lineno"> 1539</span>&#160;                <span class="comment">/* Second half is the head of the next input, p.*/</span></div>
 <div class="line"><a name="l01540"></a><span class="lineno"> 1540</span>&#160;                p-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a> = next;</div>
 <div class="line"><a name="l01541"></a><span class="lineno"> 1541</span>&#160;                <span class="comment">/* Renew QRinput.tail. */</span></div>
@@ -1439,7 +1439,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01546"></a><span class="lineno"> 1546</span>&#160;                list = next;</div>
 <div class="line"><a name="l01547"></a><span class="lineno"> 1547</span>&#160;            } <span class="keywordflow">else</span> {</div>
 <div class="line"><a name="l01548"></a><span class="lineno"> 1548</span>&#160;                <span class="comment">/* Current entry will go to the next input. */</span></div>
-<div class="line"><a name="l01549"></a><span class="lineno"> 1549</span>&#160;                prev-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = NULL;</div>
+<div class="line"><a name="l01549"></a><span class="lineno"> 1549</span>&#160;                prev-&gt;<a class="code" href="../../df/d7b/struct___q_rinput___list.html#a1f23d7348d94cb4107c57cd351e4a00c">next</a> = <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01550"></a><span class="lineno"> 1550</span>&#160;                p-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a481ad94ce05c3a74804f1633f8a09cf8">head</a> = list;</div>
 <div class="line"><a name="l01551"></a><span class="lineno"> 1551</span>&#160;                p-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a>;</div>
 <div class="line"><a name="l01552"></a><span class="lineno"> 1552</span>&#160;                input-&gt;<a class="code" href="../../d2/db7/struct___q_rinput.html#a9809b55019593773843ffafdba75f6f0">tail</a> = prev;</div>
@@ -1459,13 +1459,13 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01566"></a><span class="lineno"> 1566</span>&#160;        errno = ERANGE;</div>
 <div class="line"><a name="l01567"></a><span class="lineno"> 1567</span>&#160;        <a class="code" href="../../d5/d4f/qrinput_8c.html#ae0b2b92a9987bec0e3f6204684857bb7">QRinput_Struct_free</a>(s);</div>
 <div class="line"><a name="l01568"></a><span class="lineno"> 1568</span>&#160;        <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
-<div class="line"><a name="l01569"></a><span class="lineno"> 1569</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01569"></a><span class="lineno"> 1569</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01570"></a><span class="lineno"> 1570</span>&#160;    }</div>
 <div class="line"><a name="l01571"></a><span class="lineno"> 1571</span>&#160;    ret = <a class="code" href="../../d5/d4f/qrinput_8c.html#a9912785be23a4cf3503707e87e909e8c">QRinput_Struct_insertStructuredAppendHeaders</a>(s);</div>
 <div class="line"><a name="l01572"></a><span class="lineno"> 1572</span>&#160;    <span class="keywordflow">if</span>(ret &lt; 0) {</div>
 <div class="line"><a name="l01573"></a><span class="lineno"> 1573</span>&#160;        <a class="code" href="../../d5/d4f/qrinput_8c.html#ae0b2b92a9987bec0e3f6204684857bb7">QRinput_Struct_free</a>(s);</div>
 <div class="line"><a name="l01574"></a><span class="lineno"> 1574</span>&#160;        <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
-<div class="line"><a name="l01575"></a><span class="lineno"> 1575</span>&#160;        <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01575"></a><span class="lineno"> 1575</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01576"></a><span class="lineno"> 1576</span>&#160;    }</div>
 <div class="line"><a name="l01577"></a><span class="lineno"> 1577</span>&#160;</div>
 <div class="line"><a name="l01578"></a><span class="lineno"> 1578</span>&#160;    <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
@@ -1475,7 +1475,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01582"></a><span class="lineno"> 1582</span>&#160;    <a class="code" href="../../dd/dff/bitstream_8c.html#a31912316aa3e80a99b43652415beab71">BitStream_free</a>(bstream);</div>
 <div class="line"><a name="l01583"></a><span class="lineno"> 1583</span>&#160;    <a class="code" href="../../d5/d4f/qrinput_8c.html#a49404b1ca0e1d58a2d8ae18544606252">QRinput_free</a>(input);</div>
 <div class="line"><a name="l01584"></a><span class="lineno"> 1584</span>&#160;    <a class="code" href="../../d5/d4f/qrinput_8c.html#ae0b2b92a9987bec0e3f6204684857bb7">QRinput_Struct_free</a>(s);</div>
-<div class="line"><a name="l01585"></a><span class="lineno"> 1585</span>&#160;    <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l01585"></a><span class="lineno"> 1585</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l01586"></a><span class="lineno"> 1586</span>&#160;}</div>
 <div class="line"><a name="l01587"></a><span class="lineno"> 1587</span>&#160;</div>
 <div class="line"><a name="l01588"></a><span class="lineno"><a class="line" href="../../d5/d4f/qrinput_8c.html#a9912785be23a4cf3503707e87e909e8c"> 1588</a></span>&#160;<span class="keywordtype">int</span> <a class="code" href="../../d5/d4f/qrinput_8c.html#a9912785be23a4cf3503707e87e909e8c">QRinput_Struct_insertStructuredAppendHeaders</a>(<a class="code" href="../../da/d76/struct___q_rinput___struct.html">QRinput_Struct</a> *s)</div>
@@ -1492,7 +1492,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l01599"></a><span class="lineno"> 1599</span>&#160;    }</div>
 <div class="line"><a name="l01600"></a><span class="lineno"> 1600</span>&#160;    i = 1;</div>
 <div class="line"><a name="l01601"></a><span class="lineno"> 1601</span>&#160;    list = s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a14a237b726b7aad7dcaaccff2a864b5f">head</a>;</div>
-<div class="line"><a name="l01602"></a><span class="lineno"> 1602</span>&#160;    <span class="keywordflow">while</span>(list != NULL) {</div>
+<div class="line"><a name="l01602"></a><span class="lineno"> 1602</span>&#160;    <span class="keywordflow">while</span>(list != <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) {</div>
 <div class="line"><a name="l01603"></a><span class="lineno"> 1603</span>&#160;        <span class="keywordflow">if</span>(<a class="code" href="../../d5/d4f/qrinput_8c.html#a1ff6a1903209f05cf7874a885b2bb5d4">QRinput_insertStructuredAppendHeader</a>(list-&gt;<a class="code" href="../../d0/dd7/struct___q_rinput___input_list.html#ae8c7eebe23d1033e193195f6dea36d97">input</a>, s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#ae1b68ea889ffbcf415ed531f54bd189e">size</a>, i, s-&gt;<a class="code" href="../../da/d76/struct___q_rinput___struct.html#a5877234dae241a78499e164b33fb4fcb">parity</a>))</div>
 <div class="line"><a name="l01604"></a><span class="lineno"> 1604</span>&#160;            <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l01605"></a><span class="lineno"> 1605</span>&#160;        i++;</div>
@@ -1568,6 +1568,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="config_8h_html_a07e2e4f838c349e7ab5129b8e50896f6"><div class="ttname"><a href="../../db/d16/config_8h.html#a07e2e4f838c349e7ab5129b8e50896f6">STATIC_IN_RELEASE</a></div><div class="ttdeci">#define STATIC_IN_RELEASE</div><div class="ttdef"><b>Definition:</b> <a href="../../db/d16/config_8h_source.html#l00095">config.h:95</a></div></div>
 <div class="ttc" id="qrencode_8h_html_ab7ec78b96e63c8f019bb328a8d4f55dbaa9d3f684338689fe0855e21203b97afb"><div class="ttname"><a href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dbaa9d3f684338689fe0855e21203b97afb">QR_MODE_FNC1SECOND</a></div><div class="ttdoc">FNC1, second position. </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/dbf/qrencode_8h_source.html#l00120">qrencode.h:120</a></div></div>
 <div class="ttc" id="qrinput_8c_html_ab774facc2deb2ae0746d6da45577682c"><div class="ttname"><a href="../../d5/d4f/qrinput_8c.html#ab774facc2deb2ae0746d6da45577682c">QRinput_new</a></div><div class="ttdeci">QRinput * QRinput_new(void)</div><div class="ttdoc">Instantiate an input data object. </div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d4f/qrinput_8c_source.html#l00109">qrinput.c:109</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="qrinput_8c_html_ab2b5bfe6453cd3398778e92c9f697624"><div class="ttname"><a href="../../d5/d4f/qrinput_8c.html#ab2b5bfe6453cd3398778e92c9f697624">QRinput_appendECIheader</a></div><div class="ttdeci">int QRinput_appendECIheader(QRinput *input, unsigned int ecinum)</div><div class="ttdoc">Append ECI header. </div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d4f/qrinput_8c_source.html#l00274">qrinput.c:274</a></div></div>
 <div class="ttc" id="qrinput_8c_html_a96d92e05f872500cb1dc242440eb691b"><div class="ttname"><a href="../../d5/d4f/qrinput_8c.html#a96d92e05f872500cb1dc242440eb691b">QRinput_checkModeNum</a></div><div class="ttdeci">static int QRinput_checkModeNum(int size, const char *data)</div><div class="ttdoc">Check the input data. </div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d4f/qrinput_8c_source.html#l00362">qrinput.c:362</a></div></div>
 <div class="ttc" id="qrinput_8c_html_a464c573151c9cfbae4f7fc8faac5c8be"><div class="ttname"><a href="../../d5/d4f/qrinput_8c.html#a464c573151c9cfbae4f7fc8faac5c8be">QRinput_estimateBitStreamSizeOfEntry</a></div><div class="ttdeci">static int QRinput_estimateBitStreamSizeOfEntry(QRinput_List *entry, int version, int mqr)</div><div class="ttdoc">Estimate the length of the encoded bit stream on the current version. </div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d4f/qrinput_8c_source.html#l00856">qrinput.c:856</a></div></div>
@@ -1677,7 +1678,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

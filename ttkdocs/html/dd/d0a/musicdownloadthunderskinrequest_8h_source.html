@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -98,46 +98,48 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;<span class="comment"> * with this program; If not, see &lt;http://www.gnu.org/licenses/&gt;.</span></div>
 <div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;<span class="comment"> ***************************************************************************/</span></div>
 <div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;</div>
-<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d0/d81/musicabstractdownloadskinrequest_8h.html">musicabstractdownloadskinrequest.h</a>&quot;</span></div>
-<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;</div>
-<div class="line"><a name="l00027"></a><span class="lineno"><a class="line" href="../../d0/da4/class_music_thunder_skin_config_manager.html">   27</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a> <a class="code" href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a> : <span class="keyword">public</span> <a class="code" href="../../d9/d1d/class_t_t_k_abstract_xml.html">TTKAbstractXml</a>, <span class="keyword">public</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html">TTKAbstractReadInterface</a>&lt;MusicSkinRemoteGroupList&gt;</div>
-<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;{</div>
-<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;    <a class="code" href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a>();</div>
-<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;</div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">readBuffer</a>(MusicSkinRemoteGroupList &amp;items) <span class="keyword">override</span> <span class="keyword">final</span>;</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;};</div>
-<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../db/dad/ttkabstractxml_8h.html">ttkabstractxml.h</a>&quot;</span></div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d0/d81/musicabstractdownloadskinrequest_8h.html">musicabstractdownloadskinrequest.h</a>&quot;</span></div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;</div>
+<div class="line"><a name="l00028"></a><span class="lineno"><a class="line" href="../../d0/da4/class_music_thunder_skin_config_manager.html">   28</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a> <a class="code" href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a> : <span class="keyword">public</span> <a class="code" href="../../d9/d1d/class_t_t_k_abstract_xml.html">TTKAbstractXml</a>, <span class="keyword">public</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html">TTKAbstractReadInterface</a>&lt;MusicSkinRemoteGroupList&gt;</div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;{</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    <a class="code" href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a>();</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">readBuffer</a>(MusicSkinRemoteGroupList &amp;groups) <span class="keyword">override</span> <span class="keyword">final</span>;</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;};</div>
 <div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;</div>
-<div class="line"><a name="l00046"></a><span class="lineno"><a class="line" href="../../dc/dee/class_music_download_thunder_skin_request.html">   46</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a> <a class="code" href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a> : <span class="keyword">public</span> <a class="code" href="../../d9/d7d/class_music_abstract_download_skin_request.html">MusicAbstractDownloadSkinRequest</a></div>
-<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;{</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    Q_OBJECT</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;<span class="keyword">public</span>:</div>
-<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
-<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;</div>
-<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="../../d9/d7d/class_music_abstract_download_skin_request.html#a64e74febbdff2c6c41bad4b1a4956536">startToRequest</a>() <span class="keyword">override</span> <span class="keyword">final</span>;</div>
-<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;</div>
-<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;<span class="keyword">public</span> Q_SLOTS:</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="../../d9/d7d/class_music_abstract_download_skin_request.html#aaff4e6a32c1fff05363d2104e89e0dda">downloadFinished</a>(<span class="keyword">const</span> QByteArray &amp;bytes) <span class="keyword">override</span> <span class="keyword">final</span>;</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;};</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;<span class="preprocessor">#endif // MUSICDOWNLOADTHUNDERSKINREQUEST_H</span></div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;</div>
+<div class="line"><a name="l00047"></a><span class="lineno"><a class="line" href="../../dc/dee/class_music_download_thunder_skin_request.html">   47</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a> <a class="code" href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a> : <span class="keyword">public</span> <a class="code" href="../../d9/d7d/class_music_abstract_download_skin_request.html">MusicAbstractDownloadSkinRequest</a></div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;{</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="../../d9/d7d/class_music_abstract_download_skin_request.html#a64e74febbdff2c6c41bad4b1a4956536">startToRequest</a>() <span class="keyword">override</span> <span class="keyword">final</span>;</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;<span class="keyword">public</span> Q_SLOTS:</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="../../df/d02/class_t_t_k_abstract_network.html#af127bf2867ac3b9e045f96e20f37064f">downloadFinished</a>() <span class="keyword">override</span> <span class="keyword">final</span>;</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;};</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;<span class="preprocessor">#endif // MUSICDOWNLOADTHUNDERSKINREQUEST_H</span></div>
 <div class="ttc" id="ttkmoduleexport_8h_html_a1901ac8ec2858494367d44f9a048f597"><div class="ttname"><a href="../../d9/db0/ttkmoduleexport_8h.html#a1901ac8ec2858494367d44f9a048f597">TTK_MODULE_EXPORT</a></div><div class="ttdeci">#define TTK_MODULE_EXPORT</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/db0/ttkmoduleexport_8h_source.html#l00027">ttkmoduleexport.h:27</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_xml_html"><div class="ttname"><a href="../../d9/d1d/class_t_t_k_abstract_xml.html">TTKAbstractXml</a></div><div class="ttdoc">The class of the ttk xml interface. </div><div class="ttdef"><b>Definition:</b> <a href="../../db/dad/ttkabstractxml_8h_source.html#l00105">ttkabstractxml.h:105</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_read_interface_html"><div class="ttname"><a href="../../d2/df7/class_t_t_k_abstract_read_interface.html">TTKAbstractReadInterface</a></div><div class="ttdoc">The class of the read interface. </div><div class="ttdef"><b>Definition:</b> <a href="../../d2/d62/ttkabstractbufferinterface_8h_source.html#l00028">ttkabstractbufferinterface.h:28</a></div></div>
-<div class="ttc" id="class_music_abstract_download_skin_request_html"><div class="ttname"><a href="../../d9/d7d/class_music_abstract_download_skin_request.html">MusicAbstractDownloadSkinRequest</a></div><div class="ttdoc">The class of the download skin remote background. </div><div class="ttdef"><b>Definition:</b> <a href="../../d0/d81/musicabstractdownloadskinrequest_8h_source.html#l00075">musicabstractdownloadskinrequest.h:75</a></div></div>
+<div class="ttc" id="class_music_abstract_download_skin_request_html"><div class="ttname"><a href="../../d9/d7d/class_music_abstract_download_skin_request.html">MusicAbstractDownloadSkinRequest</a></div><div class="ttdoc">The class of the download skin remote background. </div><div class="ttdef"><b>Definition:</b> <a href="../../d0/d81/musicabstractdownloadskinrequest_8h_source.html#l00080">musicabstractdownloadskinrequest.h:80</a></div></div>
+<div class="ttc" id="ttkabstractxml_8h_html"><div class="ttname"><a href="../../db/dad/ttkabstractxml_8h.html">ttkabstractxml.h</a></div></div>
 <div class="ttc" id="class_t_t_k_abstract_read_interface_html_a09d752d73de63ccc90ccaa360aff5d47"><div class="ttname"><a href="../../d2/df7/class_t_t_k_abstract_read_interface.html#a09d752d73de63ccc90ccaa360aff5d47">TTKAbstractReadInterface::readBuffer</a></div><div class="ttdeci">virtual bool readBuffer(T &amp;items)=0</div></div>
-<div class="ttc" id="class_music_download_thunder_skin_request_html"><div class="ttname"><a href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a></div><div class="ttdoc">The class of the download thunder skin background. </div><div class="ttdef"><b>Definition:</b> <a href="../../dd/d0a/musicdownloadthunderskinrequest_8h_source.html#l00046">musicdownloadthunderskinrequest.h:46</a></div></div>
-<div class="ttc" id="class_music_abstract_download_skin_request_html_aaff4e6a32c1fff05363d2104e89e0dda"><div class="ttname"><a href="../../d9/d7d/class_music_abstract_download_skin_request.html#aaff4e6a32c1fff05363d2104e89e0dda">MusicAbstractDownloadSkinRequest::downloadFinished</a></div><div class="ttdeci">virtual void downloadFinished(const QByteArray &amp;bytes)=0</div></div>
+<div class="ttc" id="class_music_download_thunder_skin_request_html"><div class="ttname"><a href="../../dc/dee/class_music_download_thunder_skin_request.html">MusicDownloadThunderSkinRequest</a></div><div class="ttdoc">The class of the download thunder skin background. </div><div class="ttdef"><b>Definition:</b> <a href="../../dd/d0a/musicdownloadthunderskinrequest_8h_source.html#l00047">musicdownloadthunderskinrequest.h:47</a></div></div>
 <div class="ttc" id="musicabstractdownloadskinrequest_8h_html"><div class="ttname"><a href="../../d0/d81/musicabstractdownloadskinrequest_8h.html">musicabstractdownloadskinrequest.h</a></div></div>
 <div class="ttc" id="class_music_abstract_download_skin_request_html_a64e74febbdff2c6c41bad4b1a4956536"><div class="ttname"><a href="../../d9/d7d/class_music_abstract_download_skin_request.html#a64e74febbdff2c6c41bad4b1a4956536">MusicAbstractDownloadSkinRequest::startToRequest</a></div><div class="ttdeci">virtual void startToRequest()</div><div class="ttdef"><b>Definition:</b> <a href="../../d1/de4/musicabstractdownloadskinrequest_8cpp_source.html#l00009">musicabstractdownloadskinrequest.cpp:9</a></div></div>
-<div class="ttc" id="class_music_thunder_skin_config_manager_html"><div class="ttname"><a href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a></div><div class="ttdoc">The class of the thunder skin XML config manager. </div><div class="ttdef"><b>Definition:</b> <a href="../../dd/d0a/musicdownloadthunderskinrequest_8h_source.html#l00027">musicdownloadthunderskinrequest.h:27</a></div></div>
+<div class="ttc" id="class_t_t_k_abstract_network_html_af127bf2867ac3b9e045f96e20f37064f"><div class="ttname"><a href="../../df/d02/class_t_t_k_abstract_network.html#af127bf2867ac3b9e045f96e20f37064f">TTKAbstractNetwork::downloadFinished</a></div><div class="ttdeci">virtual void downloadFinished()</div><div class="ttdef"><b>Definition:</b> <a href="../../db/dbd/ttkabstractnetwork_8cpp_source.html#l00033">ttkabstractnetwork.cpp:33</a></div></div>
+<div class="ttc" id="class_music_thunder_skin_config_manager_html"><div class="ttname"><a href="../../d0/da4/class_music_thunder_skin_config_manager.html">MusicThunderSkinConfigManager</a></div><div class="ttdoc">The class of the thunder skin XML config manager. </div><div class="ttdef"><b>Definition:</b> <a href="../../dd/d0a/musicdownloadthunderskinrequest_8h_source.html#l00028">musicdownloadthunderskinrequest.h:28</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:53 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:21 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

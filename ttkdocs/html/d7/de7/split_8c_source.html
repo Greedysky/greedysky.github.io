@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -122,7 +122,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;{</div>
 <div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    <span class="keywordtype">size_t</span> len = strlen(s) + 1;</div>
 <div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;    <span class="keywordtype">void</span> *newstring = <a class="code" href="../../d5/d6d/gzguts_8h.html#adacbf80ddc99f9a9e0f6aa2bbf1fb0e9">malloc</a>(len);</div>
-<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span>(newstring == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;    <span class="keywordflow">if</span>(newstring == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keywordflow">return</span> (<span class="keywordtype">char</span> *)memcpy(newstring, s, len);</div>
 <div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;}</div>
 <div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;<span class="preprocessor">#endif</span></div>
@@ -359,7 +359,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160;    <a class="code" href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55db">QRencodeMode</a> <a class="code" href="../../d2/db7/ioapi_8h.html#a7e43d41c2fe013a373b540cba02505cf">mode</a>;</div>
 <div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;</div>
 <div class="line"><a name="l00282"></a><span class="lineno">  282</span>&#160;    newstr = <a class="code" href="../../d7/de7/split_8c.html#ab1cc1a3ff560049e22576031c7c2345b">strdup</a>(str);</div>
-<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;    <span class="keywordflow">if</span>(newstr == NULL) <span class="keywordflow">return</span> NULL;</div>
+<div class="line"><a name="l00283"></a><span class="lineno">  283</span>&#160;    <span class="keywordflow">if</span>(newstr == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>;</div>
 <div class="line"><a name="l00284"></a><span class="lineno">  284</span>&#160;</div>
 <div class="line"><a name="l00285"></a><span class="lineno">  285</span>&#160;    p = newstr;</div>
 <div class="line"><a name="l00286"></a><span class="lineno">  286</span>&#160;    <span class="keywordflow">while</span>(*p != <span class="charliteral">&#39;\0&#39;</span>) {</div>
@@ -383,13 +383,13 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="line"><a name="l00304"></a><span class="lineno">  304</span>&#160;    <span class="keywordtype">char</span> *newstr;</div>
 <div class="line"><a name="l00305"></a><span class="lineno">  305</span>&#160;    <span class="keywordtype">int</span> ret;</div>
 <div class="line"><a name="l00306"></a><span class="lineno">  306</span>&#160;</div>
-<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    <span class="keywordflow">if</span>(<span class="keywordtype">string</span> == NULL || *<span class="keywordtype">string</span> == <span class="charliteral">&#39;\0&#39;</span>) {</div>
+<div class="line"><a name="l00307"></a><span class="lineno">  307</span>&#160;    <span class="keywordflow">if</span>(<span class="keywordtype">string</span> == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a> || *<span class="keywordtype">string</span> == <span class="charliteral">&#39;\0&#39;</span>) {</div>
 <div class="line"><a name="l00308"></a><span class="lineno">  308</span>&#160;        errno = EINVAL;</div>
 <div class="line"><a name="l00309"></a><span class="lineno">  309</span>&#160;        <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l00310"></a><span class="lineno">  310</span>&#160;    }</div>
 <div class="line"><a name="l00311"></a><span class="lineno">  311</span>&#160;    <span class="keywordflow">if</span>(!casesensitive) {</div>
 <div class="line"><a name="l00312"></a><span class="lineno">  312</span>&#160;        newstr = <a class="code" href="../../d7/de7/split_8c.html#a4f2e8d88f8fa2ecbaa2f01f3bca9df06">dupAndToUpper</a>(<span class="keywordtype">string</span>, hint);</div>
-<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;        <span class="keywordflow">if</span>(newstr == NULL) <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a name="l00313"></a><span class="lineno">  313</span>&#160;        <span class="keywordflow">if</span>(newstr == <a class="code" href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a>) <span class="keywordflow">return</span> -1;</div>
 <div class="line"><a name="l00314"></a><span class="lineno">  314</span>&#160;        ret = <a class="code" href="../../d7/de7/split_8c.html#a0129b2ee08b63c0e03c7f8ee29314412">Split_splitString</a>(newstr, input, hint);</div>
 <div class="line"><a name="l00315"></a><span class="lineno">  315</span>&#160;        <a class="code" href="../../d5/d6d/gzguts_8h.html#a6d9b026f3a32ae4cad5d108f9ee45986">free</a>(newstr);</div>
 <div class="line"><a name="l00316"></a><span class="lineno">  316</span>&#160;    } <span class="keywordflow">else</span> {</div>
@@ -412,6 +412,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <div class="ttc" id="qrspec_8h_html"><div class="ttname"><a href="../../d0/d23/qrspec_8h.html">qrspec.h</a></div></div>
 <div class="ttc" id="split_8c_html_a0129b2ee08b63c0e03c7f8ee29314412"><div class="ttname"><a href="../../d7/de7/split_8c.html#a0129b2ee08b63c0e03c7f8ee29314412">Split_splitString</a></div><div class="ttdeci">static int Split_splitString(const char *string, QRinput *input, QRencodeMode hint)</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/de7/split_8c_source.html#l00252">split.c:252</a></div></div>
 <div class="ttc" id="split_8h_html"><div class="ttname"><a href="../../d4/df2/split_8h.html">split.h</a></div></div>
+<div class="ttc" id="inftrees_8c_html_a070d2ce7b6bb7e5c05602aa8c308d0c4"><div class="ttname"><a href="../../d9/d95/inftrees_8c.html#a070d2ce7b6bb7e5c05602aa8c308d0c4">NULL</a></div><div class="ttdeci">#define NULL</div><div class="ttdef"><b>Definition:</b> <a href="../../d9/d95/inftrees_8c_source.html#l00020">inftrees.c:20</a></div></div>
 <div class="ttc" id="split_8c_html_a16cc6d2bb5fb482fe7fb2c1544bfaa9a"><div class="ttname"><a href="../../d7/de7/split_8c.html#a16cc6d2bb5fb482fe7fb2c1544bfaa9a">Split_eatKanji</a></div><div class="ttdeci">static int Split_eatKanji(const char *string, QRinput *input, QRencodeMode hint)</div><div class="ttdef"><b>Definition:</b> <a href="../../d7/de7/split_8c_source.html#l00167">split.c:167</a></div></div>
 <div class="ttc" id="qrencode_8h_html_ab7ec78b96e63c8f019bb328a8d4f55dbaba5e662298585e60c652ca66148544ee"><div class="ttname"><a href="../../d3/dbf/qrencode_8h.html#ab7ec78b96e63c8f019bb328a8d4f55dbaba5e662298585e60c652ca66148544ee">QR_MODE_8</a></div><div class="ttdoc">8-bit data mode </div><div class="ttdef"><b>Definition:</b> <a href="../../d3/dbf/qrencode_8h_source.html#l00115">qrencode.h:115</a></div></div>
 <div class="ttc" id="qrinput_8c_html_acc5691d3dcadd396201ada466d3c8407"><div class="ttname"><a href="../../d5/d4f/qrinput_8c.html#acc5691d3dcadd396201ada466d3c8407">QRinput_estimateBitsModeAn</a></div><div class="ttdeci">int QRinput_estimateBitsModeAn(int size)</div><div class="ttdoc">Estimate the length of the encoded bit stream of alphabet-numeric data. </div><div class="ttdef"><b>Definition:</b> <a href="../../d5/d4f/qrinput_8c_source.html#l00491">qrinput.c:491</a></div></div>
@@ -434,7 +435,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:56 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:24 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>

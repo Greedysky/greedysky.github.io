@@ -27,7 +27,7 @@
   <td id="projectlogo"><img alt="Logo" src="../../qicon.dll"/></td>
   <td style="padding-left: 0.5em;">
    <div id="projectname">TTKMusicPlayer
-   &#160;<span id="projectnumber">4.3.0.0</span>
+   &#160;<span id="projectnumber">4.3.1.0</span>
    </div>
    <div id="projectbrief">TTKMusicPlayer imitates Kugou UI, the music player uses of qmmp core library based on Qt for windows and linux</div>
   </td>
@@ -75,9 +75,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
-<a href="#pri-static-methods">Static Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
-<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="../../d7/da2/class_abstract_engine-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">AbstractEngine Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -104,8 +102,8 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'Search');
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8cae4fd452a84d3b98f37ff699683107"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a8cae4fd452a84d3b98f37ff699683107">AbstractEngine</a> (QObject *parent=nullptr)</td></tr>
 <tr class="separator:a8cae4fd452a84d3b98f37ff699683107"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6f42a16c3f80c39991470c560e518c3"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#ae6f42a16c3f80c39991470c560e518c3">~AbstractEngine</a> ()=default</td></tr>
-<tr class="separator:ae6f42a16c3f80c39991470c560e518c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66d2f0118ed09bb634a8156ce610f443"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a66d2f0118ed09bb634a8156ce610f443">~AbstractEngine</a> ()</td></tr>
+<tr class="separator:a66d2f0118ed09bb634a8156ce610f443"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f2bdf8da8b5dea3808b6196fa2259c8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a1f2bdf8da8b5dea3808b6196fa2259c8">enqueue</a> (<a class="el" href="../../dc/d3d/class_input_source.html">InputSource</a> *source)=0</td></tr>
 <tr class="separator:a1f2bdf8da8b5dea3808b6196fa2259c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a742692a73a5870defc55969a8a5e69ec"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a742692a73a5870defc55969a8a5e69ec">play</a> ()=0</td></tr>
@@ -141,34 +139,26 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:aa7dbe6b85e81c01f53f9e8af31f5fbc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5cca76c6d68957d5312103e8203448e"><td class="memItemLeft" align="right" valign="top">static QStringList&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#af5cca76c6d68957d5312103e8203448e">protocols</a> ()</td></tr>
 <tr class="separator:af5cca76c6d68957d5312103e8203448e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1962da47b70e643c70bd6e098cd13ad"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#aa1962da47b70e643c70bd6e098cd13ad">setPriority</a> (<a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="../../dd/d27/class_engine_factory.html">EngineFactory</a> *factory, <a class="el" href="../../d2/db7/ioapi_8h.html#a787fa3cf048117ba7123753c1e74fcd6">int</a> <a class="el" href="../../de/df0/class_abstract_engine.html#a6e4cb5507a610298cbd83c7ab2b622c9">priority</a>)</td></tr>
+<tr class="separator:aa1962da47b70e643c70bd6e098cd13ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e4cb5507a610298cbd83c7ab2b622c9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d2/db7/ioapi_8h.html#a787fa3cf048117ba7123753c1e74fcd6">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a6e4cb5507a610298cbd83c7ab2b622c9">priority</a> (<a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="../../dd/d27/class_engine_factory.html">EngineFactory</a> *factory)</td></tr>
+<tr class="separator:a6e4cb5507a610298cbd83c7ab2b622c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a2fbb724d03698c3e3f9cba1451010264"><td class="memItemLeft" align="right" valign="top">QMutex *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a2fbb724d03698c3e3f9cba1451010264">mutex</a> ()</td></tr>
 <tr class="separator:a2fbb724d03698c3e3f9cba1451010264"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-methods"></a>
-Static Private Member Functions</h2></td></tr>
-<tr class="memitem:a2e5b22ceae40381530752c78e5096c8b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a2e5b22ceae40381530752c78e5096c8b">loadPlugins</a> ()</td></tr>
-<tr class="separator:a2e5b22ceae40381530752c78e5096c8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:ac9cafe653af647ebaec7a53294c0c606"><td class="memItemLeft" align="right" valign="top">QMutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#ac9cafe653af647ebaec7a53294c0c606">m_mutex</a></td></tr>
-<tr class="separator:ac9cafe653af647ebaec7a53294c0c606"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-static-attribs"></a>
-Static Private Attributes</h2></td></tr>
-<tr class="memitem:ad4067fa68cad8574cbc3576416f1a0ef"><td class="memItemLeft" align="right" valign="top">static QList&lt; <a class="el" href="../../dc/db2/class_qmmp_plugin_cache.html">QmmpPluginCache</a> * &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#ad4067fa68cad8574cbc3576416f1a0ef">m_cache</a></td></tr>
-<tr class="separator:ad4067fa68cad8574cbc3576416f1a0ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aadc066b667f4680b0fa34cb3ca916f5f"><td class="memItemLeft" align="right" valign="top">static QStringList&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#aadc066b667f4680b0fa34cb3ca916f5f">m_disabledNames</a></td></tr>
-<tr class="separator:aadc066b667f4680b0fa34cb3ca916f5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64dee2f93925d57b7f19b5f456a01700"><td class="memItemLeft" align="right" valign="top">AbstractEnginePrivate *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/class_abstract_engine.html#a64dee2f93925d57b7f19b5f456a01700">d</a></td></tr>
+<tr class="separator:a64dee2f93925d57b7f19b5f456a01700"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The <a class="el" href="../../de/df0/class_abstract_engine.html" title="The AbstractEngine class provides the base interface class of audio audio engines. ">AbstractEngine</a> class provides the base interface class of audio audio engines. </p>
 <dl class="section author"><dt>Author</dt><dd>Ilya Kotov <a href="#" onclick="location.href='mai'+'lto:'+'for'+'ko'+'tov'+'02'+'@ya'+'.r'+'u'; return false;">forko<span style="display: none;">.nosp@m.</span>tov0<span style="display: none;">.nosp@m.</span>2@ya.<span style="display: none;">.nosp@m.</span>ru</a> </dd></dl>
 
-<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00038">38</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
+<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00034">34</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a class="anchor" id="a8cae4fd452a84d3b98f37ff699683107"></a>
 <div class="memitem">
@@ -200,7 +190,7 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a class="anchor" id="ae6f42a16c3f80c39991470c560e518c3"></a>
+<a class="anchor" id="a66d2f0118ed09bb634a8156ce610f443"></a>
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
@@ -216,7 +206,7 @@ Static Private Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">default</span></span>  </td>
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -247,7 +237,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a list of the supported mime types. </p>
 
-<p>Referenced by <a class="el" href="../../d1/d8f/musicmprisplayer_8cpp_source.html#l00069">MusicMPRISPlayerRoot::supportedMimeTypes()</a>.</p>
+<p>Referenced by <a class="el" href="../../d1/d8f/musicmprisplayer_8cpp_source.html#l00071">MusicMPRISPlayerRoot::supportedMimeTypes()</a>.</p>
 
 </div>
 </div>
@@ -482,29 +472,6 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a class="anchor" id="a2e5b22ceae40381530752c78e5096c8b"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void AbstractEngine::loadPlugins </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a class="anchor" id="a2fbb724d03698c3e3f9cba1451010264"></a>
 <div class="memitem">
 <div class="memproto">
@@ -605,6 +572,36 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a class="anchor" id="a6e4cb5507a610298cbd83c7ab2b622c9"></a>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d2/db7/ioapi_8h.html#a787fa3cf048117ba7123753c1e74fcd6">int</a> AbstractEngine::priority </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="../../dd/d27/class_engine_factory.html">EngineFactory</a> *&#160;</td>
+          <td class="paramname"><em>factory</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Returns plugin priority. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">factory</td><td>Engine plugin factory. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a class="anchor" id="af5cca76c6d68957d5312103e8203448e"></a>
 <div class="memitem">
 <div class="memproto">
@@ -697,6 +694,47 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a class="anchor" id="aa1962da47b70e643c70bd6e098cd13ad"></a>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void AbstractEngine::setPriority </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d95/zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="../../dd/d27/class_engine_factory.html">EngineFactory</a> *&#160;</td>
+          <td class="paramname"><em>factory</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/db7/ioapi_8h.html#a787fa3cf048117ba7123753c1e74fcd6">int</a>&#160;</td>
+          <td class="paramname"><em>priority</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Sets engine plugin prioroty. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">factory</td><td>Engine plugin factory. </td></tr>
+    <tr><td class="paramname">priority</td><td>Priority value (a higher value corresponds to a lower priority). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a class="anchor" id="a6e351b2dc16a26dffdedd1dae4b8f54a"></a>
 <div class="memitem">
 <div class="memproto">
@@ -724,7 +762,7 @@ Static Private Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a class="anchor" id="ad4067fa68cad8574cbc3576416f1a0ef"></a>
+<a class="anchor" id="a64dee2f93925d57b7f19b5f456a01700"></a>
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
@@ -732,51 +770,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">QList&lt;<a class="el" href="../../dc/db2/class_qmmp_plugin_cache.html">QmmpPluginCache</a>*&gt;* AbstractEngine::m_cache</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00138">138</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="aadc066b667f4680b0fa34cb3ca916f5f"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QStringList AbstractEngine::m_disabledNames</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00139">139</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
-
-</div>
-</div>
-<a class="anchor" id="ac9cafe653af647ebaec7a53294c0c606"></a>
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">QMutex AbstractEngine::m_mutex</td>
+          <td class="memname">AbstractEnginePrivate* AbstractEngine::d</td>
         </tr>
       </table>
   </td>
@@ -786,7 +780,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00136">136</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
+<p>Definition at line <a class="el" href="../../dd/dcf/abstractengine_8h_source.html#l00143">143</a> of file <a class="el" href="../../dd/dcf/abstractengine_8h_source.html">abstractengine.h</a>.</p>
 
 </div>
 </div>
@@ -796,7 +790,7 @@ Static Private Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Mon Feb 23 2026 13:09:57 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Sat Dec 12 2026 16:56:26 for TTKMusicPlayer by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="../../doxygen.png" alt="doxygen"/>
 </a> 1.8.8
 </small></address>
